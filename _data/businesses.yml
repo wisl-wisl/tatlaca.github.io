@@ -84,16 +84,16 @@
   services: ["tires", "auto repair", "maintenance"]
   description: "Tire sales and full automotive service and repair."
 
-- name: "NAPA Auto Parts (W.L. Forestry Supplies)"
-  category: ["Automotive"]
+- name: "W.L. Forestry Supplies (NAPA Auto Parts)"
+  category: ["Automotive", "Trades & Construction"]
   community: "Williams Lake"
   lat: 52.1374566
   lng: -122.1527728
-  phone: "250-398-7278"
+  phone: "250-392-6699"
   address: "675 MacKenzie Ave N, Williams Lake, BC V2G 1N9"
-  website: "https://www.napacanada.com/"
-  services: ["auto parts", "truck parts", "accessories"]
-  description: "Auto and truck parts and accessories."
+  website: "https://www.wlforestry.com/"
+  services: ["forestry & logging supplies", "industrial & mining supplies", "NAPA auto parts", "saw sharpening", "safety gear", "tools", "small engine repair"]
+  description: "One-stop forestry, industrial, mining and automotive supplier; also the local NAPA Auto Parts dealer. Saw sharpening, safety gear, tools and small-engine repair."
 
 - name: "Home Hardware Building Centre"
   category: ["Trades & Construction", "Groceries & General Store"]
@@ -200,6 +200,189 @@
   services: ["propane", "tank delivery", "automatic delivery", "tank monitoring"]
   description: "Propane sales and delivery for homes, ranches and businesses across the Cariboo."
 
+- name: "Southern Irrigation"
+  category: ["Agriculture", "Trades & Construction"]
+  community: "Williams Lake"
+  lat: 52.1153762
+  lng: -122.1295792
+  phone: "250-392-2321"
+  address: "1105 S Lakeside Drive, Williams Lake, BC V2G 3A7"
+  website: "https://southernirrigation.com/"
+  services: ["irrigation", "water treatment", "pumps", "agricultural supplies"]
+  description: "Irrigation, water-treatment and pump supplies for farms, ranches and homes."
+
+- name: "Burgess Plumbing, Heating & Electrical"
+  category: ["Trades & Construction"]
+  community: "Williams Lake"
+  lat: 52.1297197
+  lng: -122.1283943
+  phone: "250-392-3301"
+  address: "36 Broadway Avenue N, Williams Lake, BC V2G 1B8"
+  website: "https://burgessphe.com/"
+  services: ["plumbing", "heating", "electrical", "HVAC"]
+  description: "Plumbing, heating, electrical and HVAC sales and service, serving the Cariboo since 1953."
+
+- name: "RL7 Mechanical"
+  category: ["Trades & Construction"]
+  community: "Williams Lake"
+  lat: 52.140974
+  lng: -122.15931
+  phone: "250-392-1742"
+  address: "1065 Murray Drive, Williams Lake, BC V2G 4K8"
+  website: "https://www.rl7mechanical.ca/"
+  services: ["heating", "cooling", "plumbing", "24/7 emergency"]
+  description: "Family-run heating, cooling and plumbing contractor for residential, commercial and industrial work, with 24/7 emergency service."
+
+- name: "Air & Water Home Environment Centre"
+  category: ["Trades & Construction"]
+  community: "Williams Lake"
+  lat: 52.1363105
+  lng: -122.1340561
+  phone: "250-392-4440"
+  address: "260F Broadway Avenue N, Williams Lake, BC V2G 2X9"
+  website: "https://www.airandwater.ca/"
+  services: ["water treatment", "reverse osmosis", "filtration", "water conditioners", "air quality"]
+  description: "Water-treatment and home-environment specialists — reverse osmosis, filtration, conditioners and air quality (handy for well water)."
+
+- name: "Canada Post — Williams Lake"
+  category: ["Government & Community Services"]
+  community: "Williams Lake"
+  lat: 52.12798
+  lng: -122.1436
+  phone: "250-392-7543"
+  address: "48 2nd Avenue S, Williams Lake, BC V2G 1H0"
+  website: "https://www.canadapost-postescanada.ca/"
+  services: ["mail", "parcels", "PO boxes"]
+  description: "Main post office (Williams Lake Stn Main)."
+
+- name: "Central Cariboo Transfer Station (Williams Lake Landfill)"
+  category: ["Government & Community Services"]
+  community: "Williams Lake"
+  lat: 52.1549537
+  lng: -122.1839223
+  phone: "250-392-3351"
+  address: "5025 Frizzi Road, Williams Lake, BC V2G 5E4"
+  website: "https://www.cariboord.ca/living-here/garbage-and-recycling/landfills-and-transfer-stations/central-cariboo-transfer-station/"
+  services: ["refuse", "waste disposal", "recycling"]
+  description: "Cariboo Regional District transfer station and recycling depot for Williams Lake (call to confirm hours)."
+
+- name: "Shoppers Drug Mart"
+  category: ["Health & Emergency"]
+  community: "Williams Lake"
+  lat: 52.127911
+  lng: -122.135097
+  phone: "250-392-3333"
+  address: "101-715 Oliver Street, Williams Lake, BC V2G 1M9"
+  website: "https://www.shoppersdrugmart.ca/en/store-locator/store/283"
+  services: ["pharmacy", "prescriptions", "retail"]
+  description: "Pharmacy and retail drug store at Lake City Centre."
+
+- name: "Kornak & Hamm's Pharmacy"
+  category: ["Health & Emergency"]
+  community: "Williams Lake"
+  lat: 52.12675
+  lng: -122.1410647
+  phone: "250-398-8177"
+  address: "366 Yorston Street, Williams Lake, BC V2G 4J5"
+  services: ["pharmacy", "prescriptions", "compounding"]
+  description: "Independent community pharmacy."
+
+- name: "Speedy Petey's Wash & Lube"
+  category: ["Automotive"]
+  community: "Williams Lake"
+  lat: 52.1256336
+  lng: -122.1196822
+  phone: "250-392-3262"
+  address: "1268 South Broadway Avenue, Williams Lake, BC V2G 1A2"
+  services: ["touchless car wash", "wand wash bays", "oil change", "lube"]
+  description: "Touchless automatic car wash, high-pressure wand bays and quick-lube."
+
+- name: "Blacky's Truck & Car Wash"
+  category: ["Automotive"]
+  community: "Williams Lake"
+  lat: 52.1421856
+  lng: -122.1600213
+  address: "1130 Boundary Street, Williams Lake, BC V2G 4L5"
+  services: ["car wash", "truck wash", "vacuums", "detailing"]
+  description: "Six-bay truck and car wash with vacuums and detailing; coin-operated after hours."
+
+- name: "Chuck's Auto Supply"
+  category: ["Automotive"]
+  community: "Williams Lake"
+  lat: 52.123443
+  lng: -122.139143
+  phone: "250-398-7012"
+  address: "548 MacKenzie Ave S, Williams Lake, BC V2G 1E1"
+  website: "https://chucksauto.com/"
+  services: ["auto parts", "supplies"]
+  description: "Locally owned auto parts and supplies store."
+
+- name: "Stampede Glass"
+  category: ["Automotive", "Trades & Construction"]
+  community: "Williams Lake"
+  lat: 52.1273879
+  lng: -122.146492
+  phone: "250-392-5681"
+  address: "48 Yorston Street, Williams Lake, BC V2G 4J5"
+  website: "https://www.stampedeglass.com/"
+  services: ["auto glass", "windshields", "residential glass", "commercial glass"]
+  description: "Auto, residential and commercial glass — windshields, windows and screens."
+
+- name: "Station House Gallery & Gift Shop"
+  category: ["Arts & Retail"]
+  community: "Williams Lake"
+  lat: 52.1288342
+  lng: -122.1474802
+  phone: "250-392-6113"
+  address: "1 MacKenzie Avenue N, Williams Lake, BC V2G 1N4"
+  website: "https://www.stationhousegallery.com/"
+  services: ["art gallery", "gift shop", "local art & crafts"]
+  description: "Public art gallery and gift shop in the historic railway station, featuring local artists and crafts."
+
+- name: "Tasco Supplies"
+  category: ["Trades & Construction"]
+  community: "Williams Lake"
+  lat: 52.132734
+  lng: -122.1482442
+  phone: "250-392-6232"
+  address: "336 MacKenzie Avenue N, Williams Lake, BC V2G 1N7"
+  website: "https://www.tascosupplies.com/"
+  services: ["industrial supplies", "welding", "hydraulics", "power tools", "PPE", "fasteners"]
+  description: "Industrial and welding supplier for the Cariboo since 1971 — hydraulics, welding, tools, PPE and fasteners."
+
+- name: "NorWest Vac & Environmental"
+  category: ["Trades & Construction"]
+  community: "Williams Lake"
+  lat: 52.1452871
+  lng: -122.1621959
+  phone: "250-392-4647"
+  address: "1165 MacKenzie Avenue N, Williams Lake, BC V2G 4P3"
+  website: "https://norwestvac.ca/"
+  services: ["hydrovac", "septic pumping", "potable water", "porta-potty rentals"]
+  description: "Hydrovac excavation, septic pumping, potable water and portable-toilet rentals."
+
+- name: "Enterprise Rent-A-Car"
+  category: ["Transportation", "Automotive"]
+  community: "Williams Lake"
+  lat: 52.1279472
+  lng: -122.1361069
+  phone: "250-392-2976"
+  address: "665 Oliver Street, Williams Lake, BC V2G 1M8"
+  website: "https://www.enterprise.ca/en/car-rental-locations/ca/bc/williams-lake-c4wl.html"
+  services: ["car rental", "truck rental"]
+  description: "Car and truck rentals."
+
+- name: "Red Shred's Bike & Board Shed"
+  category: ["Outdoor & Guiding", "Arts & Retail"]
+  community: "Williams Lake"
+  lat: 52.1276561
+  lng: -122.1457143
+  phone: "250-398-7873"
+  address: "95 South 1st Avenue, Williams Lake, BC V2G 1H4"
+  website: "https://redshreds.com/"
+  services: ["bikes", "snowboards", "sales", "service", "rentals"]
+  description: "Bike and board shop — mountain bikes, snowboards, gear, service and trail info."
+
 # ------------------------------ Riske Creek ---------------------------------
 - name: "Historic Chilcotin Lodge"
   category: ["Lodging", "Food & Drink"]
@@ -264,6 +447,24 @@
   services: ["grass-fed beef", "store", "restaurant"]
   description: "Ranch store and restaurant at Redstone offering naturally raised, grass-fed meats."
 
+- name: "Canada Post — Alexis Creek"
+  category: ["Government & Community Services"]
+  community: "Alexis Creek"
+  lat: 52.083527
+  lng: -123.277538
+  address: "Highway 20, Alexis Creek, BC V0L 1A0"
+  website: "https://www.canadapost-postescanada.ca/"
+  services: ["mail", "parcels"]
+  description: "Community postal outlet."
+
+- name: "Alexis Creek Transfer Station"
+  category: ["Government & Community Services"]
+  community: "Alexis Creek"
+  address: "2890 Alexis Creek-Nazko Road"
+  website: "https://www.cariboord.ca/living-here/garbage-and-recycling/landfills-and-transfer-stations/"
+  services: ["refuse", "waste disposal"]
+  description: "Cariboo Regional District refuse/transfer site (uncontrolled — no set hours)."
+
 # --------------------------- Chilanko Forks ---------------------------------
 - name: "Chilanko Forks General Store"
   category: ["Groceries & General Store"]
@@ -290,6 +491,14 @@
   lng: -124.0755761
   services: ["cabins", "fishing"]
   description: "Fishing resort on Puntzi Lake."
+
+- name: "Puntzi Lake Landfill"
+  category: ["Government & Community Services"]
+  community: "Chilanko Forks"
+  address: "11875 Chilcotin Highway 20"
+  website: "https://www.cariboord.ca/living-here/garbage-and-recycling/landfills-and-transfer-stations/"
+  services: ["refuse", "waste disposal"]
+  description: "Cariboo Regional District refuse site (uncontrolled — no set hours)."
 
 # ------------------------------ Tatla Lake ----------------------------------
 - name: "Tatla Manor Motel"
@@ -535,6 +744,32 @@
   website: "https://petershaughnessy.ca/"
   description: "Handcrafted sculptural boxes."
 
+- name: "Canada Post — Tatla Lake"
+  category: ["Government & Community Services"]
+  community: "Tatla Lake"
+  lat: 51.9046106
+  lng: -124.6016768
+  address: "Highway 20, Tatla Lake, BC V0L 1V0"
+  website: "https://www.canadapost-postescanada.ca/"
+  services: ["mail", "parcels"]
+  description: "Community postal outlet."
+
+- name: "Tatla Lake Landfill"
+  category: ["Government & Community Services"]
+  community: "Tatla Lake"
+  address: "16131 Chilcotin Highway 20"
+  website: "https://www.cariboord.ca/living-here/garbage-and-recycling/landfills-and-transfer-stations/"
+  services: ["refuse", "waste disposal"]
+  description: "Cariboo Regional District refuse site (uncontrolled — no set hours)."
+
+- name: "Cochin Landfill"
+  category: ["Government & Community Services"]
+  community: "Tatla Lake"
+  address: "5534 Tatlayoko-Henry's Crossing Road"
+  website: "https://www.cariboord.ca/living-here/garbage-and-recycling/landfills-and-transfer-stations/"
+  services: ["refuse", "waste disposal"]
+  description: "Cariboo Regional District refuse site serving the Tatlayoko valley (uncontrolled — no set hours)."
+
 # ------------------------------ Kleena Kleene -------------------------------
 - name: "Clearwater Lake Lodge & Resort"
   category: ["Lodging", "Food & Drink"]
@@ -546,6 +781,14 @@
   website: "https://clearwaterlakelodge.com/"
   services: ["chalets", "full-board meals"]
   description: "Lakeside log chalets with full-board dining on Clearwater Lake."
+
+- name: "Kleena Kleene Landfill"
+  category: ["Government & Community Services"]
+  community: "Kleena Kleene"
+  address: "19582 Chilcotin Highway 20"
+  website: "https://www.cariboord.ca/living-here/garbage-and-recycling/landfills-and-transfer-stations/"
+  services: ["refuse", "waste disposal"]
+  description: "Cariboo Regional District refuse site (uncontrolled — no set hours)."
 
 # ------------------------------- Nimpo Lake ---------------------------------
 - name: "Stewart's Lodge & Camps"
@@ -610,6 +853,24 @@
   website: "https://www.nuktessli.com/"
   services: ["fly-in", "hiking", "cabins"]
   description: "Remote fly-in alpine cabins and guided hiking in the Coast Mountains."
+
+- name: "Canada Post — Nimpo Lake"
+  category: ["Government & Community Services"]
+  community: "Nimpo Lake"
+  lat: 52.33333
+  lng: -125.15
+  address: "1128 Chilcotin-Bella Coola Highway 20, Nimpo Lake, BC V0L 1R0"
+  website: "https://www.canadapost-postescanada.ca/"
+  services: ["mail", "parcels"]
+  description: "Community postal outlet."
+
+- name: "West Chilcotin Landfill"
+  category: ["Government & Community Services"]
+  community: "Nimpo Lake"
+  address: "21731 Chilcotin Highway 20"
+  website: "https://www.cariboord.ca/living-here/garbage-and-recycling/landfills-and-transfer-stations/"
+  services: ["refuse", "waste disposal"]
+  description: "Cariboo Regional District refuse site serving the West Chilcotin (uncontrolled — no set hours)."
 
 # ------------------------------ Anahim Lake ---------------------------------
 - name: "Anahim Lake Trading"
@@ -987,6 +1248,16 @@
   website: "https://www.pacificcoastal.com/"
   services: ["scheduled flights", "air travel"]
   description: "Scheduled passenger air service from Williams Lake to Vancouver."
+
+- name: "Canada Post — Bella Coola"
+  category: ["Government & Community Services"]
+  community: "Bella Coola"
+  lat: 52.3722654
+  lng: -126.7565686
+  address: "912 Dean Avenue, Bella Coola, BC V0T 1C0"
+  website: "https://www.canadapost-postescanada.ca/"
+  services: ["mail", "parcels"]
+  description: "Community post office."
 
 - name: "Bella Coola Harbour Authority"
   category: ["Transportation"]

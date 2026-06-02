@@ -11,6 +11,13 @@ For this directory the version parts mean:
 - **minor** — new capabilities or notable content: a new feature or a batch of new listings.
 - **patch** — small fixes: individual listing corrections, copy or style tweaks.
 
+## [0.1.1](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.0...v0.1.1) (2026-06-02)
+
+
+### Added
+
+* launch the West Chilcotin & Bella Coola directory ([84af298](https://github.com/wisl-wisl/tatlaca.github.io/commit/84af2984d890811c70598dd16008fb40d352054b))
+
 ## [0.1.0] - 2026-06-01
 
 ### Added

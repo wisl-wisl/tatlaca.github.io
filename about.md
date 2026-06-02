@@ -7,7 +7,7 @@ permalink: /about/
 
 # About this directory
 
-🆓 **Always free** — free to use and free to list. No fees, no ads, no paid placements.
+💰 **Always free** — free to use and free to list. No fees, no ads, no paid placements.
 
 🔓 **Open source** — the whole site is public on [GitHub](https://github.com/wisl-wisl/tatlaca.github.io).
 

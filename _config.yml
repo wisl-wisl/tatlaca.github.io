@@ -1,29 +1,62 @@
+# Site settings
 title: West Chilcotin & Bella Coola Directory
 description: >-
   A one-stop business and services directory for the communities of the West
   Chilcotin and Bella Coola corridor — from Williams Lake to Bella Coola, BC.
-url: https://tatla.ca
+url: "https://tatla.ca"
 lang: en-CA
-version: 0.1.1
-github_repo: https://github.com/wisl-wisl/tatlaca.github.io
-google_form_embed_url: >-
-  https://docs.google.com/forms/d/e/1FAIpQLScPtDSvqq8Beb6j7B6o7sXS45S2o48nwOukEOMnr8m5X_0crQ/viewform?embedded=true
+
+# Current released version. Bumped automatically by release-please on each
+# release (do not edit by hand). Surfaced in the site footer as a link to the
+# matching GitHub Release. The trailing annotation tells release-please which
+# value to update — leave it in place.
+version: 0.1.1 # x-release-please-version
+
+# Source repository (shown as a GitHub icon in the top-right nav)
+github_repo: "https://github.com/wisl-wisl/tatlaca.github.io"
+
+# Google Form embed for /add-listing/ (the "Add or Update a Listing" form).
+# This is the form's responder URL with ?embedded=true. Leave blank to show the
+# "email us" fallback instead. Not sensitive, so it lives here (not a secret).
+# To edit the form's questions, edit it in Google Forms (it's on the WISL account).
+google_form_embed_url: "https://docs.google.com/forms/d/e/1FAIpQLScPtDSvqq8Beb6j7B6o7sXS45S2o48nwOukEOMnr8m5X_0crQ/viewform?embedded=true"
+
+# Theme
 theme: just-the-docs
+
+# Just the Docs configuration
+# Native theme search is left on for page navigation; the directory's own
+# substring search over business data is custom (assets/js/search.js).
 search_enabled: true
 search:
   heading_level: 2
   previews: 3
   tokenizer_separator: /[\s/]+/
+
+# Top navigation / external links
 aux_links:
-  Add your business: /add-listing/
-footer_content: 'Contact: <a href="mailto:tatlaca@wisl.earth">tatlaca@wisl.earth</a>'
+  "Add your business": "/add-listing/"
+
+# Footer
+footer_content: >-
+  Contact: <a href="mailto:tatlaca@wisl.earth">tatlaca@wisl.earth</a>
+
+# Google Analytics (GA4). Just the Docs injects gtag.js when ga_tracking is set.
+# The Measurement ID (G-XXXXXXXXXX) is NOT sensitive — it ships in client-side JS,
+# so it lives here, not in a secret. Comment out ga_tracking to turn analytics off.
 ga_tracking: G-22WYL5BB0Y
 ga_tracking_anonymize_ip: true
+
+# Colours / branding (Just the Docs)
 color_scheme: tatlaca
+
+# Build settings
 markdown: kramdown
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
+
+# Files Jekyll should not copy into the build
 exclude:
   - Gemfile
   - Gemfile.lock

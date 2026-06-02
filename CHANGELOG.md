@@ -11,6 +11,13 @@ For this directory the version parts mean:
 - **minor** — new capabilities or notable content: a new feature or a batch of new listings.
 - **patch** — small fixes: individual listing corrections, copy or style tweaks.
 
+## [0.1.3](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.2...v0.1.3) (2026-06-02)
+
+
+### Added
+
+* add Williams Lake services, Canada Post, refuse sites + geocode ([#5](https://github.com/wisl-wisl/tatlaca.github.io/issues/5)) ([6f3cde0](https://github.com/wisl-wisl/tatlaca.github.io/commit/6f3cde02672478310829d433f39e0e931e8d75db))
+
 ## [0.1.2](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.1...v0.1.2) (2026-06-02)
 
 

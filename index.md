@@ -7,6 +7,23 @@ permalink: /
 
 # West Chilcotin & Bella Coola Directory
 
+Find any business or service between **Williams Lake** and **Bella Coola** — lodging,
+fuel, groceries, trades, health, guiding and more. Start typing to search by name, phone
+number, address, community, or service.
+
+<div class="dir-search">
+  <input
+    type="search"
+    id="dir-search-input"
+    class="dir-search__input"
+    placeholder="🔍 Search businesses, services, phone, address…"
+    autocomplete="off"
+    aria-label="Search the directory" />
+  <p class="dir-search__status" id="dir-search-status"></p>
+</div>
+
+<div class="biz-grid" id="dir-search-results"></div>
+
 <aside class="emergency-card" aria-label="Emergency contacts">
   <p class="emergency-card__lead">
     <span class="emergency-card__911">911</span>
@@ -22,23 +39,6 @@ permalink: /
     📶 <strong>Cell reception is limited.</strong> <a href="/map/">See the coverage map</a>.
   </p>
 </aside>
-
-Find any business or service between **Williams Lake** and **Bella Coola** — lodging,
-fuel, groceries, trades, health, guiding and more. Start typing to search by name, phone
-number, address, community, or service.
-
-<div class="dir-search">
-  <input
-    type="search"
-    id="dir-search-input"
-    class="dir-search__input"
-    placeholder="Search businesses, services, phone, address…"
-    autocomplete="off"
-    aria-label="Search the directory" />
-  <p class="dir-search__status" id="dir-search-status"></p>
-</div>
-
-<div class="biz-grid" id="dir-search-results"></div>
 
 Browse instead: [by category](/browse/categories/){: .btn .btn-outline } [by community](/browse/communities/){: .btn .btn-outline } [on the map](/map/){: .btn .btn-outline }
 

@@ -11,6 +11,13 @@ For this directory the version parts mean:
 - **minor** — new capabilities or notable content: a new feature or a batch of new listings.
 - **patch** — small fixes: individual listing corrections, copy or style tweaks.
 
+## [0.1.2](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.1...v0.1.2) (2026-06-02)
+
+
+### Fixed
+
+* surface search above the emergency card on the home page ([#3](https://github.com/wisl-wisl/tatlaca.github.io/issues/3)) ([2502804](https://github.com/wisl-wisl/tatlaca.github.io/commit/25028042616fac950a8d84799bdc705a3fd52272))
+
 ## [0.1.1](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.0...v0.1.1) (2026-06-02)
 
 

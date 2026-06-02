@@ -11,6 +11,13 @@ For this directory the version parts mean:
 - **minor** — new capabilities or notable content: a new feature or a batch of new listings.
 - **patch** — small fixes: individual listing corrections, copy or style tweaks.
 
+## [0.1.4](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.3...v0.1.4) (2026-06-02)
+
+
+### Added
+
+* add DriveBC, airports, rest stops, EV charging, ICBC/Service BC + more ([#7](https://github.com/wisl-wisl/tatlaca.github.io/issues/7)) ([5df6655](https://github.com/wisl-wisl/tatlaca.github.io/commit/5df665590e46bdd9c05a7fb676c3491f6db7f02a))
+
 ## [0.1.3](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.2...v0.1.3) (2026-06-02)
 
 

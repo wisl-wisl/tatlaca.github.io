@@ -11,6 +11,13 @@ For this directory the version parts mean:
 - **minor** — new capabilities or notable content: a new feature or a batch of new listings.
 - **patch** — small fixes: individual listing corrections, copy or style tweaks.
 
+## [0.1.6](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.5...v0.1.6) (2026-06-02)
+
+
+### Added
+
+* add About page ([#11](https://github.com/wisl-wisl/tatlaca.github.io/issues/11)) ([4893fb1](https://github.com/wisl-wisl/tatlaca.github.io/commit/4893fb1bbc7dd2b2b3c40fbbc51efbb1e84d8b35))
+
 ## [0.1.5](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.4...v0.1.5) (2026-06-02)
 
 

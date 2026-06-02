@@ -372,6 +372,13 @@
   services: ["car rental", "truck rental"]
   description: "Car and truck rentals."
 
+- name: "Patrick King Photography"
+  category: ["Arts & Retail"]
+  community: "Williams Lake"
+  website: "https://www.patrick-king.ca/"
+  services: ["photography", "portraits", "commercial photography"]
+  description: "Williams Lake-based photographer — portrait, commercial and fine-art photography."
+
 - name: "Red Shred's Bike & Board Shed"
   category: ["Outdoor & Guiding", "Arts & Retail"]
   community: "Williams Lake"
@@ -382,6 +389,56 @@
   website: "https://redshreds.com/"
   services: ["bikes", "snowboards", "sales", "service", "rentals"]
   description: "Bike and board shop — mountain bikes, snowboards, gear, service and trail info."
+
+- name: "ICBC Driver Licensing — Williams Lake"
+  category: ["Government & Community Services"]
+  community: "Williams Lake"
+  lat: 52.1302168
+  lng: -122.1380105
+  phone: "250-398-4211"
+  address: "104-540 Borland Street, Williams Lake, BC V2G 1R8"
+  website: "https://www.icbc.com/"
+  services: ["driver licensing", "knowledge & road tests", "Autoplan insurance", "BC Services Card"]
+  description: "ICBC driver-licensing office (inside the Service BC centre) — licences, road tests and Autoplan."
+
+- name: "Service BC Centre — Williams Lake"
+  category: ["Government & Community Services"]
+  community: "Williams Lake"
+  lat: 52.1302168
+  lng: -122.1380105
+  phone: "250-398-4211"
+  address: "540 Borland Street, Williams Lake, BC V2G 1R8"
+  website: "https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services/servicebc/service-bc-location-williams-lake"
+  services: ["provincial government services", "BC Services Card", "permits", "payments"]
+  description: "In-person provincial government services for the Cariboo-Chilcotin."
+
+- name: "Williams Lake Sportsmen's Association (WLSA)"
+  category: ["Outdoor & Guiding"]
+  community: "Williams Lake"
+  lat: 52.0897631
+  lng: -122.1324803
+  phone: "778-775-7548"
+  address: "920 Bond Lake Road, Williams Lake, BC V2G 2V2"
+  website: "https://wlsa.ca/"
+  services: ["shooting ranges", "archery", "rod & gun club", "membership"]
+  description: "Members' rod & gun club with rifle, pistol, shotgun and archery ranges (formerly the Williams Lake Rod & Gun Club)."
+
+- name: "EV Fast Charging — Williams Lake"
+  category: ["Fuel"]
+  community: "Williams Lake"
+  address: "Williams Lake City Hall, 450 Mart Street, Williams Lake, BC V2G 1N3"
+  services: ["EV charging", "DC fast charger", "CCS", "CHAdeMO", "Tesla Supercharger"]
+  description: "Public EV charging in Williams Lake — BC Hydro DC fast charger at City Hall, plus fast chargers and Tesla Superchargers at Prosperity Ridge."
+
+- name: "Williams Lake Regional Airport (YWL)"
+  category: ["Transportation"]
+  community: "Williams Lake"
+  lat: 52.1865716
+  lng: -122.066372
+  address: "3000 Airport Road, Williams Lake, BC V2G 5M1"
+  website: "https://www.williamslake.ca/195/Airport"
+  services: ["scheduled flights", "general aviation", "charters", "customs (port of entry)"]
+  description: "The regional airport (CYWL), ~8 km northeast of town — scheduled service to Vancouver (Pacific Coastal), general aviation and a CBSA port of entry."
 
 # ------------------------------ Riske Creek ---------------------------------
 - name: "Historic Chilcotin Lodge"
@@ -464,6 +521,25 @@
   website: "https://www.cariboord.ca/living-here/garbage-and-recycling/landfills-and-transfer-stations/"
   services: ["refuse", "waste disposal"]
   description: "Cariboo Regional District refuse/transfer site (uncontrolled — no set hours)."
+
+- name: "Hanceville Rest Area"
+  category: ["Transportation", "Fuel"]
+  community: "Alexis Creek"
+  lat: 51.9366979
+  lng: -122.9874433
+  address: "Highway 20, Hanceville, BC"
+  services: ["rest area", "EV charging", "DC fast charger"]
+  description: "Highway 20 rest area about 100 km west of Williams Lake — has a 50 kW DC fast charger (the last EV charging westbound for ~370 km, until Bella Coola)."
+
+- name: "Bull Canyon Rest Area (Provincial Park)"
+  category: ["Transportation", "Outdoor & Guiding"]
+  community: "Alexis Creek"
+  lat: 52.0831234
+  lng: -123.277992
+  address: "Highway 20, ~6 km west of Alexis Creek, BC"
+  website: "https://bcparks.ca/bull-canyon-park/"
+  services: ["rest area", "picnic tables", "outhouses", "camping"]
+  description: "Highway 20 rest area and provincial park beside the Chilcotin River — picnic tables, outhouses and campsites (gated late Sept to mid-May)."
 
 # --------------------------- Chilanko Forks ---------------------------------
 - name: "Chilanko Forks General Store"
@@ -872,6 +948,12 @@
   services: ["refuse", "waste disposal"]
   description: "Cariboo Regional District refuse site serving the West Chilcotin (uncontrolled — no set hours)."
 
+- name: "Nimpo Lake Water Aerodrome"
+  category: ["Transportation"]
+  community: "Nimpo Lake"
+  services: ["seaplane base", "floatplane charters", "aviation fuel"]
+  description: "Floatplane base (CAF8) on Nimpo Lake — charter and fly-out operators, docking and aviation fuel; a well-known stop for pilots heading north."
+
 # ------------------------------ Anahim Lake ---------------------------------
 - name: "Anahim Lake Trading"
   category: ["Groceries & General Store", "Fuel"]
@@ -995,6 +1077,21 @@
   website: "https://xeni.ca/"
   description: "Tsilhqot'in community government (Nemaiah Valley). Verify nearest-service community."
 
+- name: "Anahim Lake Airport (YAA)"
+  category: ["Transportation"]
+  community: "Anahim Lake"
+  lat: 52.457244
+  lng: -125.3074639
+  services: ["scheduled flights", "general aviation"]
+  description: "Community airport (CAJ4 / YAA) with scheduled Pacific Coastal service to Vancouver and the Bella Coola valley."
+
+- name: "Pollywog Marsh Rest Area"
+  category: ["Transportation", "Fuel"]
+  community: "Anahim Lake"
+  address: "Highway 20 (Pollywog Marsh), west of Anahim Lake, BC"
+  services: ["rest area", "picnic tables", "outhouse", "EV charging", "DC fast charger"]
+  description: "Highway 20 rest area at Pollywog Marsh (a Ducks Unlimited wetland) west of Anahim Lake — picnic tables, outhouse and a BC Hydro EV fast charger."
+
 # -------------------------------- Stuie -------------------------------------
 - name: "Tweedsmuir Park Lodge"
   category: ["Lodging", "Outdoor & Guiding"]
@@ -1089,6 +1186,13 @@
   address: "Norwegian Heritage House, 1885 Highway 20, Hagensborg, BC"
   services: ["maps", "brochures", "travel guides"]
   description: "Visitor information at the Norwegian Heritage House."
+
+- name: "Bella Coola Airport (QBC)"
+  category: ["Transportation"]
+  community: "Hagensborg"
+  address: "Highway 20, Hagensborg, BC"
+  services: ["scheduled flights", "general aviation"]
+  description: "The Bella Coola valley airport (CYBD / QBC), located in Hagensborg — scheduled Pacific Coastal service to Vancouver and Anahim Lake."
 
 # ------------------------------ Bella Coola ---------------------------------
 - name: "Bella Coola Co-op"
@@ -1259,6 +1363,14 @@
   services: ["mail", "parcels"]
   description: "Community post office."
 
+- name: "EV Fast Charging — Bella Coola"
+  category: ["Fuel"]
+  community: "Bella Coola"
+  lat: 52.373171
+  lng: -126.7565045
+  services: ["EV charging", "DC fast charger", "Level 2", "CCS", "CHAdeMO", "J1772"]
+  description: "BC Hydro public EV charging in Bella Coola — one DC fast charger and one Level 2 (the western end of the Highway 20 charging gap)."
+
 - name: "Bella Coola Harbour Authority"
   category: ["Transportation"]
   community: "Bella Coola"
@@ -1292,6 +1404,13 @@
   description: "15-bed hospital providing acute, emergency and residential care, with a walk-in clinic and pharmacy. In an emergency call 911."
 
 # --------------------------- Region-wide / other ----------------------------
+- name: "DriveBC — Highway 20 Road Conditions"
+  category: ["Transportation"]
+  community: "Williams Lake"
+  website: "https://www.drivebc.ca/"
+  services: ["road conditions", "highway closures", "weather", "webcams"]
+  description: "Provincial road-information service — current Highway 20 conditions, closures, events and webcams between Williams Lake and Bella Coola. Check before you travel."
+
 - name: "Tsilhqot'in National Government"
   category: ["Government & Community Services"]
   community: "Williams Lake"

@@ -1,0 +1,34 @@
+---
+layout: null
+permalink: /assets/search-data.json
+---
+{%- comment -%}
+  Generated search index. One record per business in _data/businesses.yml.
+  `blob` is a single lowercase string of every searchable field so the client
+  can do one substring (.includes) check per record. Array fields (category,
+  services) are joined to space-separated strings.
+{%- endcomment -%}
+[
+{%- for b in site.data.businesses -%}
+  {%- assign cats = b.category -%}
+  {%- if cats == nil -%}{%- assign cats = "" -%}{%- elsif cats.first -%}{%- assign cats = cats | join: ", " -%}{%- endif -%}
+  {%- assign servs = b.services -%}
+  {%- if servs == nil -%}{%- assign servs = "" -%}{%- elsif servs.first -%}{%- assign servs = servs | join: ", " -%}{%- endif -%}
+  {%- capture blob -%}{{ b.name }} {{ cats }} {{ b.community }} {{ b.phone }} {{ b.email }} {{ b.website }} {{ b.address }} {{ b.hours }} {{ servs }} {{ b.description }}{%- endcapture -%}
+  {
+    "name": {{ b.name | jsonify }},
+    "category": {{ cats | jsonify }},
+    "community": {{ b.community | jsonify }},
+    "phone": {{ b.phone | jsonify }},
+    "email": {{ b.email | jsonify }},
+    "website": {{ b.website | jsonify }},
+    "address": {{ b.address | jsonify }},
+    "hours": {{ b.hours | jsonify }},
+    "services": {{ servs | jsonify }},
+    "description": {{ b.description | jsonify }},
+    "lat": {{ b.lat | default: "null" }},
+    "lng": {{ b.lng | default: "null" }},
+    "blob": {{ blob | downcase | strip | jsonify }}
+  }{%- unless forloop.last -%},{%- endunless -%}
+{%- endfor -%}
+]

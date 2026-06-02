@@ -1,0 +1,16 @@
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Bundler
+vendor/
+.bundle/
+
+# Runtime config written by CI from secrets — never commit
+_config_secrets.yml
+
+# OS / editor
+.DS_Store
+*.swp

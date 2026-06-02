@@ -1,0 +1,11 @@
+// "tatlaca" color scheme — slate blue accent.
+//
+// Just the Docs always imports color_schemes/light first (its purple defaults
+// use !default), then imports this scheme on top, so we only need to override
+// the accent variables. Selected via `color_scheme: tatlaca` in _config.yml.
+
+$tatlaca-slate: #2f5d8a; // links, active nav, primary buttons
+$tatlaca-slate-dk: #244a6e; // darker tone (button hover is auto-darkened)
+
+$link-color: $tatlaca-slate;
+$btn-primary-color: $tatlaca-slate;

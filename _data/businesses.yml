@@ -1,0 +1,1030 @@
+# =============================================================================
+# Business & services directory data
+# =============================================================================
+# This single file is the source of truth for every listing on the site.
+# Search, the category/community browse pages, and the map are all generated
+# from it. Add a new listing by copying a block below and filling it in.
+#
+# Fields:
+#   name        (required)  Business or service name
+#   category    (required)  One name, or a list, matching _data/categories.yml
+#   community   (required)  One name matching _data/communities.yml
+#   phone       (optional)  Free-form; searchable (e.g. "250-476-1131")
+#   email       (optional)
+#   website     (optional)  Full URL including https://
+#   address     (optional)  Street / highway address; searchable
+#   lat / lng   (optional)  Decimal coordinates; needed to appear on the map
+#   hours       (optional)  Free-form opening hours
+#   services    (optional)  List of short tags; also searchable
+#   description (optional)  One or two sentences
+#
+# -----------------------------------------------------------------------------
+# PROVENANCE / ACCURACY (read before launch):
+#   These listings were compiled from public web sources in 2026 — chiefly the
+#   Tatla Communities directory (tatlacommunities.ca) and Tourism Bella Coola
+#   (bellacoola.ca), plus business listing sites. Treat everything as a starting
+#   point to VERIFY, not as confirmed fact:
+#     * Phone numbers / addresses should be double-checked with each business.
+#     * `community` is a best-effort placement for a few remote lodges/ranches
+#       whose source listing did not state a town — confirm and correct.
+#     * `lat`/`lng` were geocoded via the Google Places API (2026) by business
+#       name. They point at the mapped business location and are usually
+#       accurate, but spot-check before launch. Listings with no confident
+#       match were left without coordinates.
+#   This is not exhaustive: many local businesses have no web presence. Use the
+#   "Add your business" page to fill the gaps.
+# =============================================================================
+
+# ------------------------------ Williams Lake -------------------------------
+# Williams Lake is the regional hub at the east end of Highway 20 — the nearest
+# full-service town for the West Chilcotin. These are services that residents of
+# the remote communities to the west often drive in for (feed, tires, parts,
+# building supplies, veterinary care, storage).
+- name: "Beaver Valley Feeds"
+  category: ["Agriculture"]
+  community: "Williams Lake"
+  lat: 52.1251873
+  lng: -122.125098
+  phone: "250-392-6282"
+  address: "1050 MacKenzie Ave S, Williams Lake, BC V2G 3Y1"
+  website: "https://www.beavervalleyfeeds.com/"
+  services: ["livestock feed", "farm & ranch supplies", "seed", "fencing", "pet food"]
+  description: "Feed and farm/ranch supply store — livestock feed, seed, fencing, garden and pet supplies."
+
+- name: "R&R Pro Cycle"
+  category: ["Automotive"]
+  community: "Williams Lake"
+  lat: 52.1161478
+  lng: -122.1309558
+  phone: "250-392-2300"
+  address: "1065 South Lakeside Drive, Williams Lake, BC V2G 3A7"
+  website: "https://www.rrprocycle.com/"
+  services: ["ATVs", "side-by-sides", "snowmobiles", "motorcycles", "parts", "service"]
+  description: "Powersports dealership and service — Honda, Can-Am, Ski-Doo ATVs, side-by-sides, snowmobiles and motorcycles."
+
+- name: "Spectra Power Sports"
+  category: ["Automotive"]
+  community: "Williams Lake"
+  lat: 52.1444256
+  lng: -122.1370497
+  phone: "250-392-3201"
+  address: "770 N Broadway, Williams Lake, BC V2G 2V7"
+  website: "https://www.spectrapowersports.com/"
+  services: ["ATVs", "UTVs", "snowmobiles", "parts", "service", "rentals"]
+  description: "Polaris and Yamaha powersports dealer — new and used ATVs, UTVs and snowmobiles, plus parts, service and rentals."
+
+- name: "Integra Tire"
+  category: ["Automotive"]
+  community: "Williams Lake"
+  lat: 52.1242453
+  lng: -122.1424513
+  phone: "250-392-9551"
+  address: "332 MacKenzie Ave S, Williams Lake, BC V2G 1C7"
+  website: "https://integratire.com/centre/williams-lake/"
+  services: ["tires", "auto repair", "maintenance"]
+  description: "Tire sales and full automotive service and repair."
+
+- name: "NAPA Auto Parts (W.L. Forestry Supplies)"
+  category: ["Automotive"]
+  community: "Williams Lake"
+  lat: 52.1374566
+  lng: -122.1527728
+  phone: "250-398-7278"
+  address: "675 MacKenzie Ave N, Williams Lake, BC V2G 1N9"
+  website: "https://www.napacanada.com/"
+  services: ["auto parts", "truck parts", "accessories"]
+  description: "Auto and truck parts and accessories."
+
+- name: "Home Hardware Building Centre"
+  category: ["Trades & Construction", "Groceries & General Store"]
+  community: "Williams Lake"
+  lat: 52.1234368
+  lng: -122.1375327
+  phone: "250-392-4232"
+  address: "250 South 6th Ave, Williams Lake, BC V2G 1K9"
+  website: "https://www.homehardware.ca/en/store/57340"
+  services: ["lumber", "building materials", "tools", "paint", "plumbing", "hardware"]
+  description: "Hardware and building centre — lumber, building materials, tools, paint, plumbing and housewares."
+
+- name: "Animal Care Hospital of Williams Lake"
+  category: ["Pets & Veterinary"]
+  community: "Williams Lake"
+  lat: 52.166644
+  lng: -122.164933
+  phone: "250-392-5510"
+  address: "4615 Cattle Drive, Williams Lake, BC V2G 5E8"
+  website: "https://www.animalcarehospital.ca/"
+  services: ["veterinary", "large animal", "farm calls", "horses", "pets"]
+  description: "Full-service veterinary hospital for small and large animals, including farm and ranch calls."
+
+- name: "House of Storage"
+  category: ["Storage & Rentals"]
+  community: "Williams Lake"
+  lat: 52.1267889
+  lng: -122.1465109
+  phone: "778-412-9045"
+  address: "105 MacKenzie Ave S, Williams Lake, BC V2G 1C4"
+  services: ["self storage", "climate controlled", "secure access"]
+  description: "Secure, climate-controlled self-storage with card access and video monitoring."
+
+- name: "Cariboo Memorial Hospital"
+  category: ["Health & Emergency"]
+  community: "Williams Lake"
+  lat: 52.1373721
+  lng: -122.1434983
+  phone: "250-392-4411"
+  address: "517 North 6th Avenue, Williams Lake, BC V2G 2G8"
+  website: "https://www.interiorhealth.ca/locations/cariboo-memorial-hospital"
+  services: ["hospital", "24-hour emergency", "inpatient", "outpatient clinics"]
+  description: "The Cariboo's regional hospital, with 24-hour emergency care, inpatient and outpatient services. In an emergency call 911."
+
+- name: "Save-On-Foods"
+  category: ["Groceries & General Store"]
+  community: "Williams Lake"
+  lat: 52.1291923
+  lng: -122.1355285
+  phone: "250-392-7225"
+  address: "730 Oliver Street, Williams Lake, BC V2G 1N1"
+  website: "https://www.saveonfoods.com/store-information/williams-lake/987"
+  services: ["groceries", "produce", "meat", "pharmacy", "bakery"]
+  description: "Full-service supermarket with an in-store pharmacy; open daily."
+
+- name: "Kal Tire"
+  category: ["Automotive"]
+  community: "Williams Lake"
+  lat: 52.124427
+  lng: -122.125748
+  address: "1055 MacKenzie Ave S, Williams Lake, BC V2G 3X9"
+  website: "https://www.kaltire.com/en/locations/?store=045-williams-lake-store"
+  services: ["tires", "wheel service", "mechanical"]
+  description: "Tire sales and automotive service."
+
+- name: "Windsor Plywood"
+  category: ["Trades & Construction"]
+  community: "Williams Lake"
+  lat: 52.1252622
+  lng: -122.1269791
+  phone: "250-398-4250"
+  address: "910 MacKenzie Ave S, Williams Lake, BC V2G 3Y1"
+  website: "https://www.windsorplywood.ca/pages/williams-lake"
+  services: ["lumber", "plywood", "doors", "flooring", "renovation supplies"]
+  description: "Lumber, plywood, doors, flooring and home-renovation products."
+
+- name: "Williams Lake Veterinary Hospital"
+  category: ["Pets & Veterinary"]
+  community: "Williams Lake"
+  lat: 52.138031
+  lng: -122.134718
+  phone: "250-398-8253"
+  address: "306 Broadway Avenue N, Williams Lake, BC V2G 2Y7"
+  website: "https://www.williamslakevet.ca/"
+  services: ["veterinary", "companion animals", "livestock", "house calls"]
+  description: "Veterinary services for companion animals and livestock; makes house and farm calls."
+
+- name: "All Kinds of Storage"
+  category: ["Storage & Rentals"]
+  community: "Williams Lake"
+  lat: 52.1116471
+  lng: -122.1351836
+  phone: "250-303-3303"
+  address: "1000 Hutchison Drive, Williams Lake, BC V2G 3P7"
+  website: "https://allkindsofstorage.ca/williams-lake-location/"
+  services: ["self storage", "RV storage", "boat storage", "vehicle storage", "drive-up access"]
+  description: "Self, RV, boat and vehicle storage with drive-up access."
+
+- name: "Superior Propane"
+  category: ["Fuel"]
+  community: "Williams Lake"
+  address: "5 Cattle Drive, Williams Lake, BC"
+  website: "https://www.superiorpropane.com/city/williams-lake/"
+  services: ["propane", "tank delivery", "automatic delivery", "tank monitoring"]
+  description: "Propane sales and delivery for homes, ranches and businesses across the Cariboo."
+
+# ------------------------------ Riske Creek ---------------------------------
+- name: "Historic Chilcotin Lodge"
+  category: ["Lodging", "Food & Drink"]
+  community: "Riske Creek"
+  lat: 51.9685612
+  lng: -122.5282645
+  phone: "250-659-5646"
+  email: "chilcotinlodge@gmail.com"
+  address: "1080 Stack Valley Road, Riske Creek, BC V0L 1T0"
+  website: "https://www.thehistoricchilcotinlodge.com/"
+  services: ["rooms", "restaurant", "camping"]
+  description: "Pioneer-style log lodge and restaurant built in 1940 — one of the last authentic roadhouses in the Chilcotin."
+
+# ----------------------------- Alexis Creek ---------------------------------
+- name: "Happy Eater"
+  category: ["Food & Drink"]
+  community: "Alexis Creek"
+  lat: 52.0833516
+  lng: -123.2788228
+  description: "Local restaurant in Alexis Creek."
+
+- name: "Doodle Bugs Café"
+  category: ["Food & Drink"]
+  community: "Alexis Creek"
+  description: "Café in Alexis Creek."
+
+- name: "Doug's Repair"
+  category: ["Automotive"]
+  community: "Alexis Creek"
+  lat: 52.0830476
+  lng: -123.2789548
+  services: ["repairs", "parts", "tires", "supplies"]
+  description: "Automotive servicing, parts, tires and supplies."
+
+- name: "RCMP — Alexis Creek Detachment"
+  category: ["Health & Emergency", "Government & Community Services"]
+  community: "Alexis Creek"
+  lat: 52.0848209
+  lng: -123.2838896
+  phone: "250-394-4211"
+  website: "https://www.rcmp-grc.gc.ca/"
+  description: "Police detachment serving the central Chilcotin."
+
+- name: "Tsi Del Del (Redstone) First Nation"
+  category: ["Government & Community Services"]
+  community: "Alexis Creek"
+  website: "https://tsideldel.org/"
+  description: "Tsilhqot'in community government near Alexis Creek."
+
+- name: "Chilcotin River Trading"
+  category: ["Groceries & General Store"]
+  community: "Alexis Creek"
+  lat: 52.01024
+  lng: -123.1700259
+  description: "Trading post and general store serving the central Chilcotin."
+
+- name: "Kinikinik / Pasture to Plate"
+  category: ["Food & Drink", "Agriculture"]
+  community: "Alexis Creek"
+  lat: 52.1320943
+  lng: -123.6983884
+  services: ["grass-fed beef", "store", "restaurant"]
+  description: "Ranch store and restaurant at Redstone offering naturally raised, grass-fed meats."
+
+# --------------------------- Chilanko Forks ---------------------------------
+- name: "Chilanko Forks General Store"
+  category: ["Groceries & General Store"]
+  community: "Chilanko Forks"
+  description: "General store on Highway 20, about 56 km west of Alexis Creek."
+
+- name: "Puntzi Lake Bakery + Restaurant"
+  category: ["Food & Drink"]
+  community: "Chilanko Forks"
+  description: "Bakery and restaurant near Puntzi Lake, just off Highway 20."
+
+- name: "Barney's Lakeside Resort"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Chilanko Forks"
+  lat: 52.1676251
+  lng: -124.0707229
+  services: ["cabins", "RV sites", "fishing"]
+  description: "Lakeside resort on Puntzi Lake with cabins, camping and rainbow-trout fishing."
+
+- name: "Woodlands Fishing Resort"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Chilanko Forks"
+  lat: 52.1952294
+  lng: -124.0755761
+  services: ["cabins", "fishing"]
+  description: "Fishing resort on Puntzi Lake."
+
+# ------------------------------ Tatla Lake ----------------------------------
+- name: "Tatla Manor Motel"
+  category: ["Lodging"]
+  community: "Tatla Lake"
+  lat: 51.9050776
+  lng: -124.5997815
+  phone: "250-476-1339"
+  address: "16417 Highway 20, Tatla Lake, BC V0L 1V0"
+  website: "https://tatlalakemotel.com/"
+  description: "Roadside motel on Highway 20 in Tatla Lake."
+
+- name: "West Chilcotin Trading"
+  category: ["Groceries & General Store", "Fuel", "Automotive"]
+  community: "Tatla Lake"
+  lat: 51.9046115
+  lng: -124.6016376
+  phone: "250-476-1111"
+  address: "Highway 20, Tatla Lake, BC V0L 1V0"
+  services: ["store", "supplies", "gas", "light mechanical repairs"]
+  description: "General store and trading post with gas and light mechanical repairs."
+
+- name: "West Chilcotin Health Centre"
+  category: ["Health & Emergency"]
+  community: "Tatla Lake"
+  lat: 51.9042375
+  lng: -124.6021252
+  phone: "250-476-1114"
+  address: "16452 Highway 20, Tatla Lake, BC V0L 1V0"
+  description: "Community health centre and emergency services for the West Chilcotin."
+
+- name: "West Chilcotin Healthcare Society"
+  category: ["Health & Emergency"]
+  community: "Tatla Lake"
+  lat: 51.9042375
+  lng: -124.6021252
+  email: "wchcsociety@gmail.com"
+  description: "Society supporting healthcare in the West Chilcotin."
+
+- name: "Tatla Lake School"
+  category: ["Government & Community Services"]
+  community: "Tatla Lake"
+  lat: 51.8956213
+  lng: -124.636163
+  phone: "250-476-1117"
+  description: "Local public school."
+
+- name: "Tatla Lake Library"
+  category: ["Government & Community Services"]
+  community: "Tatla Lake"
+  lat: 51.9038907
+  lng: -124.6038253
+  phone: "250-476-1242"
+  description: "Community library."
+
+- name: "Tatla Lake Christian Fellowship"
+  category: ["Government & Community Services"]
+  community: "Tatla Lake"
+  phone: "250-476-1291"
+  description: "Local faith community."
+
+- name: "Interior Roads — Tatla Lake Yard"
+  category: ["Transportation", "Trades & Construction"]
+  community: "Tatla Lake"
+  phone: "250-476-1206"
+  description: "Highway 20 road maintenance contractor yard."
+
+- name: "Mountain Shadow Metal"
+  category: ["Trades & Construction"]
+  community: "Tatla Lake"
+  phone: "250-476-1386"
+  services: ["metal work", "fabrication"]
+  description: "Metal fabrication and welding."
+
+- name: "Halfway Ranch"
+  category: ["Agriculture"]
+  community: "Tatla Lake"
+  lat: 51.9164062
+  lng: -124.719342
+  address: "Chignell Road & Highway 20, Tatla Lake, BC"
+  description: "Working ranch on Highway 20."
+
+- name: "Eagle Bear Lodge (Eagle Lake Paradise Resort)"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Tatla Lake"
+  lat: 51.8934295
+  lng: -124.436492
+  phone: "604-629-9577"
+  address: "5833 Jenkins Way, Eagle Lake, BC"
+  website: "https://eaglebearlodge.com/"
+  description: "Lakeside resort and lodge at Eagle Lake."
+
+# Health & wellness practitioners (West Chilcotin / Tatla Lake area)
+- name: "Audra Peterson — Registered Massage Therapist"
+  category: ["Health & Emergency"]
+  community: "Tatla Lake"
+  email: "audrapeterson66@gmail.com"
+  description: "Massage therapy."
+
+- name: "Bryn Thompson — Physiotherapist"
+  category: ["Health & Emergency"]
+  community: "Tatla Lake"
+  email: "brynthompsonpt@gmail.com"
+  description: "Physiotherapy."
+
+- name: "Lisa Hartwick — Psychotherapist"
+  category: ["Health & Emergency"]
+  community: "Tatla Lake"
+  email: "lisahartwick@gmail.com"
+  description: "Counselling and psychotherapy."
+
+- name: "WISL — West Information Services Limited"
+  category: ["Professional & Financial Services"]
+  community: "Tatla Lake"
+  phone: "250-900-1959"
+  email: "info@wisl.earth"
+  website: "https://wisl.earth"
+  services: ["IT consulting", "managed services", "Ubiquiti UniFi systems", "Linux & open source", "emergency support"]
+  description: "Technology consulting and managed IT services for the West Chilcotin — creators of this directory."
+
+# ----------------- Tatlayoko valley (part of Tatla Lake) --------------------
+- name: "Eagle Roost Guest House"
+  category: ["Lodging"]
+  community: "Tatla Lake"
+  lat: 51.9216893
+  lng: -124.4761125
+  website: "https://eagleroostguesthouse.com/"
+  description: "Guest house in the Tatlayoko valley."
+
+- name: "Barn Boutique"
+  category: ["Arts & Retail"]
+  community: "Tatla Lake"
+  website: "https://eagleroostguesthouse.com/pages/barnboutique.html"
+  description: "Local artisan and gift shop."
+
+- name: "Chilko Lake Lodge"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Tatla Lake"
+  lat: 51.6220798
+  lng: -124.1447266
+  website: "https://www.facebook.com/chilkolake/"
+  description: "Lodge at Chilko Lake / Tatlayoko area."
+
+- name: "Bear Camp at Chilko Lake"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Tatla Lake"
+  lat: 51.6184918
+  lng: -124.1496306
+  website: "https://chilkolake.com/"
+  description: "Wilderness camp and guiding at Chilko Lake."
+
+- name: "Homathko River Inn"
+  category: ["Lodging"]
+  community: "Tatla Lake"
+  lat: 51.6921482
+  lng: -124.4275652
+  website: "https://homathkoriver.com/"
+  description: "Inn at the south end of Tatlayoko Lake."
+
+- name: "Chilko River Lodge"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Tatla Lake"
+  lat: 51.6963266
+  lng: -124.1065983
+  website: "https://chilkoriverlodge.ca/"
+  description: "Riverside lodge on the Chilko River."
+
+- name: "Tsylos Park Lodge and Adventures"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Tatla Lake"
+  lat: 51.6332425
+  lng: -124.135118
+  website: "https://tsylos.com/"
+  description: "Wilderness lodge and guided adventures at Chilko Lake."
+
+- name: "Bracewell's Wilderness Adventure"
+  category: ["Outdoor & Guiding", "Lodging"]
+  community: "Tatla Lake"
+  lat: 51.4782996
+  lng: -124.350456
+  website: "https://www.bracewell.com/"
+  description: "Guided horseback and wilderness adventures."
+
+- name: "Terra Nostra Guest Ranch"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Tatla Lake"
+  lat: 52.0238286
+  lng: -124.9925176
+  website: "https://terranostra-guestranch.com/"
+  description: "Guest ranch in the West Chilcotin."
+
+- name: "Whitesaddle Country Inn"
+  category: ["Lodging"]
+  community: "Tatla Lake"
+  website: "https://whitesaddlecountryinn.com/"
+  description: "Country inn near Bluff Lake / Tatlayoko."
+
+- name: "White Saddle Air Services"
+  category: ["Transportation", "Outdoor & Guiding"]
+  community: "Tatla Lake"
+  lat: 51.7419006
+  lng: -124.7390692
+  website: "https://whitesaddleair.com/"
+  services: ["helicopter", "charter", "flightseeing"]
+  description: "Helicopter charter and flightseeing services."
+
+- name: "Dane Ranch"
+  category: ["Agriculture"]
+  community: "Tatla Lake"
+  email: "cordy_cox@hotmail.com"
+  description: "Working ranch in the Tatlayoko valley."
+
+# Artisans (West Chilcotin)
+- name: "Cedar Mueller — Sculptor"
+  category: ["Arts & Retail"]
+  community: "Tatla Lake"
+  website: "https://cedarmueller.com/"
+  description: "Sculptor."
+
+- name: "Fritz Mueller — Luthier"
+  category: ["Arts & Retail"]
+  community: "Tatla Lake"
+  website: "https://classicalguitars.ca/"
+  description: "Maker of classical guitars."
+
+- name: "Chris Czajkowski — Author"
+  category: ["Arts & Retail"]
+  community: "Tatla Lake"
+  website: "https://wildernessdweller.ca/"
+  description: "Wilderness author."
+
+- name: "Jack Peterson — Painter"
+  category: ["Arts & Retail"]
+  community: "Tatla Lake"
+  website: "https://mountainnorthart.com/"
+  description: "Painter."
+
+- name: "Peter Shaughnessy — Sculptural Boxes"
+  category: ["Arts & Retail"]
+  community: "Tatla Lake"
+  lat: 51.680352
+  lng: -124.420981
+  website: "https://petershaughnessy.ca/"
+  description: "Handcrafted sculptural boxes."
+
+# ------------------------------ Kleena Kleene -------------------------------
+- name: "Clearwater Lake Lodge & Resort"
+  category: ["Lodging", "Food & Drink"]
+  community: "Kleena Kleene"
+  lat: 52.0089368
+  lng: -125.0024398
+  phone: "250-476-1150"
+  address: "19579 Chilcotin Highway 20, Kleena Kleene, BC"
+  website: "https://clearwaterlakelodge.com/"
+  services: ["chalets", "full-board meals"]
+  description: "Lakeside log chalets with full-board dining on Clearwater Lake."
+
+# ------------------------------- Nimpo Lake ---------------------------------
+- name: "Stewart's Lodge & Camps"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Nimpo Lake"
+  phone: "250-742-3388"
+  email: "wild@stewartslodge.com"
+  address: "21173 Chilcotin-Bella Coola Highway, Nimpo Lake, BC V0L 1R0"
+  lat: 52.3453035
+  lng: -125.1529937
+  website: "https://www.stewartslodge.com/"
+  services: ["fishing", "fly-in trips", "floatplane tours", "cabins"]
+  description: "Lakefront lodge offering fishing, hunting and floatplane fly-out trips. Toll-free 1-800-668-4335."
+
+- name: "Nimpo Lake Resort"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Nimpo Lake"
+  lat: 52.370706
+  lng: -125.235814
+  website: "https://nimpolakeresort.com/"
+  services: ["lakefront cabins", "wifi", "fishing", "paddling"]
+  description: "Quiet lakefront cabins on Nimpo Lake."
+
+- name: "Nimpo Lake Waterfront Resort"
+  category: ["Lodging"]
+  community: "Nimpo Lake"
+  lat: 52.341889
+  lng: -125.1496568
+  website: "http://nimpolakewaterfrontresort.com/"
+  services: ["cabins", "motel", "RV sites"]
+  description: "Log cabins, motel units and RV sites on Nimpo Lake."
+
+- name: "Wilderness Rim Resort"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Nimpo Lake"
+  lat: 52.3270559
+  lng: -125.1410633
+  services: ["fly fishing", "rainbow trout"]
+  description: "Sport-fishing resort on Nimpo Lake."
+
+- name: "Tweedsmuir Air Services"
+  category: ["Transportation", "Outdoor & Guiding"]
+  community: "Nimpo Lake"
+  lat: 52.3451729
+  lng: -125.1535519
+  services: ["floatplane", "fly-in", "flightseeing"]
+  description: "Floatplane backcountry fly-in and air tour services."
+
+- name: "Retreat Wilderness Inn"
+  category: ["Lodging"]
+  community: "Nimpo Lake"
+  lat: 52.3429232
+  lng: -125.1494191
+  services: ["inn", "suites"]
+  description: "Wilderness inn and suites at Nimpo Lake."
+
+- name: "Nuk Tessli Wilderness Experience"
+  category: ["Outdoor & Guiding", "Lodging"]
+  community: "Nimpo Lake"
+  lat: 52.0379578
+  lng: -125.549367
+  website: "https://www.nuktessli.com/"
+  services: ["fly-in", "hiking", "cabins"]
+  description: "Remote fly-in alpine cabins and guided hiking in the Coast Mountains."
+
+# ------------------------------ Anahim Lake ---------------------------------
+- name: "Anahim Lake Trading"
+  category: ["Groceries & General Store", "Fuel"]
+  community: "Anahim Lake"
+  address: "6621 Christensen Road, Anahim Lake, BC V0L 1C0"
+  lat: 52.4638521
+  lng: -125.3054599
+  services: ["groceries", "liquor", "lottery", "post office", "gas bar"]
+  description: "Country general store and gas bar with groceries, liquor, lottery and post office."
+
+- name: "McLean Trading Store"
+  category: ["Groceries & General Store"]
+  community: "Anahim Lake"
+  lat: 52.4649851
+  lng: -125.3025186
+  phone: "250-742-3266"
+  address: "6638 Christensen Road, Anahim Lake, BC V0L 1C0"
+  services: ["groceries", "general goods"]
+  description: "General store with groceries and everyday items."
+
+- name: "Donna's Restaurant"
+  category: ["Food & Drink"]
+  community: "Anahim Lake"
+  lat: 52.4655015
+  lng: -125.3024582
+  description: "Restaurant opposite McLean Trading Store."
+
+- name: "Grandma's Corner Services"
+  category: ["Fuel"]
+  community: "Anahim Lake"
+  lat: 52.4648219
+  lng: -125.3002615
+  phone: "250-742-3280"
+  address: "6650 Christensen Road, Anahim Lake, BC V0L 1C0"
+  services: ["gasoline"]
+  description: "Gasoline service station."
+
+- name: "2 Mile Gas & Diesel Bar"
+  category: ["Fuel"]
+  community: "Anahim Lake"
+  phone: "250-742-2395"
+  address: "Highway 20, Anahim Lake, BC"
+  services: ["gas", "diesel"]
+  description: "Gas and diesel bar on Highway 20."
+
+- name: "Ulkatcho First Nation Canco Gas Station"
+  category: ["Fuel"]
+  community: "Anahim Lake"
+  lat: 52.4499096
+  lng: -125.284128
+  phone: "250-742-9307"
+  address: "Highway 20, Anahim Lake, BC"
+  services: ["gas", "diesel", "EV charging"]
+  description: "Gas station with an electric-vehicle charging station, opened 2023."
+
+- name: "West Chilcotin Forest Products Ltd"
+  category: ["Trades & Construction"]
+  community: "Anahim Lake"
+  lat: 52.4713113
+  lng: -125.3136967
+  phone: "250-742-3217"
+  address: "Highway 20, Anahim Lake, BC"
+  description: "Sawmill and forest products."
+
+- name: "Tolamy Acres"
+  category: ["Agriculture"]
+  community: "Anahim Lake"
+  services: ["greenhouse", "local produce"]
+  description: "Privately run greenhouse offering fresh local produce in season."
+
+- name: "Red Cariboo Resort"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Anahim Lake"
+  lat: 52.5275865
+  lng: -125.3837045
+  website: "https://www.redcariboo.com/"
+  description: "Resort in a secluded area near Anahim Lake."
+
+- name: "Anahim Lake Resort"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Anahim Lake"
+  lat: 52.5124966
+  lng: -125.3424983
+  services: ["cabins", "RV sites", "fishing"]
+  description: "Lakeside resort on Anahim Lake with cabins, RV sites and fishing."
+
+- name: "Eagle's Nest Resort"
+  category: ["Lodging", "Food & Drink", "Outdoor & Guiding"]
+  community: "Anahim Lake"
+  lat: 52.505015
+  lng: -125.367071
+  phone: "250-742-3707"
+  website: "https://www.eaglesnest-resort.com/"
+  services: ["lakeview rooms", "cabins", "dining", "floatplane tours"]
+  description: "Year-round lakeside resort on a secluded peninsula, with rooms, log cabins and a restaurant overlooking Anahim Lake."
+
+- name: "Escott Bay Resort"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Anahim Lake"
+  lat: 52.4941992
+  lng: -125.3160978
+  website: "https://www.escottbay.com/"
+  services: ["cabins", "chalets", "RV sites", "boat rental", "fishing"]
+  description: "Family-run resort on Anahim Lake with self-contained cabins, chalets and RV sites."
+
+- name: "RCMP — Anahim Lake Detachment"
+  category: ["Health & Emergency", "Government & Community Services"]
+  community: "Anahim Lake"
+  lat: 52.4653202
+  lng: -125.3005773
+  phone: "250-742-3211"
+  address: "6647 Christensen Road, Anahim Lake, BC V0L 1C0"
+  website: "https://rcmp.ca/en/bc/anahim-lake"
+  description: "Police detachment serving Anahim Lake and the West Chilcotin. In an emergency call 911."
+
+- name: "Xeni Gwet'in First Nation"
+  category: ["Government & Community Services"]
+  community: "Anahim Lake"
+  lat: 51.4671386
+  lng: -123.9449806
+  website: "https://xeni.ca/"
+  description: "Tsilhqot'in community government (Nemaiah Valley). Verify nearest-service community."
+
+# -------------------------------- Stuie -------------------------------------
+- name: "Tweedsmuir Park Lodge"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Stuie"
+  lat: 52.3700523
+  lng: -126.0684916
+  services: ["wilderness lodge", "wildlife tours", "bear viewing"]
+  description: "Wilderness lodge in Tweedsmuir Park offering guided wildlife and bear-viewing tours."
+
+- name: "Great Bear Chalet"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Stuie"
+  lat: 52.4081592
+  lng: -125.9372399
+  services: ["chalet", "fishing", "wildlife viewing"]
+  description: "Riverside chalet on the Atnarko River in Tweedsmuir Park, near prime bear-viewing waters."
+
+# -------------------------------- Firvale -----------------------------------
+- name: "Firvale Wilderness Camp"
+  category: ["Lodging", "Outdoor & Guiding"]
+  community: "Firvale"
+  lat: 52.4407004
+  lng: -126.2829167
+  services: ["A-frame cabins", "glamping domes", "fishing", "hiking"]
+  description: "Eco-lodge on Highway 20 with A-frame cabins and glamping domes in the Great Bear Rainforest."
+
+- name: "Nusatsum River Guest House + Cabins"
+  category: ["Lodging"]
+  community: "Firvale"
+  lat: 52.3980689
+  lng: -126.4689512
+  services: ["guest house", "cabins"]
+  description: "Guest house and cabins beside the Nusatsum River in the Bella Coola Valley."
+
+# ------------------------------ Hagensborg ----------------------------------
+- name: "Hagensborg Mercantile"
+  category: ["Groceries & General Store"]
+  community: "Hagensborg"
+  phone: "250-982-2637"
+  address: "1801 Highway 20, Hagensborg, BC V0T 1H0"
+  services: ["groceries", "meat", "produce", "bakery", "hardware"]
+  description: "Family-owned grocery store and community hub."
+
+- name: "Mountain Valley Organics"
+  category: ["Groceries & General Store", "Agriculture"]
+  community: "Hagensborg"
+  lat: 52.3916496
+  lng: -126.5453335
+  services: ["organic produce", "eggs", "honey", "beer", "wine", "spirits"]
+  description: "Organic market with local vegetables, fruit, herbs, eggs and honey."
+
+- name: "Shop Easy Foods"
+  category: ["Groceries & General Store"]
+  community: "Hagensborg"
+  lat: 52.3898849
+  lng: -126.562767
+  services: ["groceries", "ATM"]
+  description: "Grocery store with an ATM."
+
+- name: "Bella Coola Valley Inn"
+  category: ["Lodging", "Food & Drink"]
+  community: "Hagensborg"
+  lat: 52.3707254
+  lng: -126.7552432
+  website: "https://www.bellacoolavalleyinn.ca/"
+  services: ["rooms", "restaurant"]
+  description: "Inn with comfortable rooms and a restaurant serving local cuisine."
+
+- name: "Rainforest Accommodations"
+  category: ["Lodging"]
+  community: "Hagensborg"
+  description: "Cozy forest lodge in Hagensborg."
+
+- name: "Bailey Bridge Campsite and Cabins"
+  category: ["Lodging"]
+  community: "Hagensborg"
+  lat: 52.4058289
+  lng: -126.4998801
+  services: ["RV sites", "tent camping", "cabins"]
+  description: "Family-owned campground and cabin rentals."
+
+- name: "North Shore Guest House"
+  category: ["Lodging"]
+  community: "Hagensborg"
+  lat: 52.407858
+  lng: -126.5059681
+  description: "Guest house with gardens and mountain views."
+
+- name: "Visitor Information Booth"
+  category: ["Government & Community Services"]
+  community: "Hagensborg"
+  address: "Norwegian Heritage House, 1885 Highway 20, Hagensborg, BC"
+  services: ["maps", "brochures", "travel guides"]
+  description: "Visitor information at the Norwegian Heritage House."
+
+# ------------------------------ Bella Coola ---------------------------------
+- name: "Bella Coola Co-op"
+  category: ["Groceries & General Store", "Fuel"]
+  community: "Bella Coola"
+  phone: "250-799-5326"
+  address: "450 MacKenzie Street, Bella Coola, BC V0T 1C0"
+  lat: 52.3711904
+  lng: -126.7540123
+  services: ["groceries", "produce", "meat", "fuel", "liquor", "hardware"]
+  description: "Community-owned co-op with groceries, fuel station, liquor and hardware."
+
+- name: "Kopas Store"
+  category: ["Arts & Retail", "Outdoor & Guiding"]
+  community: "Bella Coola"
+  lat: 52.3712686
+  lng: -126.7566965
+  services: ["sporting goods", "marine charts", "topo maps", "fishing licences", "clothing", "giftware"]
+  description: "General and sporting-goods store; fishing licences, maps, clothing and gifts."
+
+- name: "Bella Café"
+  category: ["Food & Drink"]
+  community: "Bella Coola"
+  lat: 52.3660056
+  lng: -126.6546778
+  services: ["coffee", "baked goods", "souvenirs"]
+  description: "Family-owned café serving organic coffee and baked goods."
+
+- name: "El'Con Service Station"
+  category: ["Fuel", "Automotive"]
+  community: "Bella Coola"
+  lat: 52.3713015
+  lng: -126.7559765
+  services: ["gas", "diesel", "propane", "car wash", "convenience"]
+  description: "Gas station and convenience store, open seven days a week."
+
+- name: "Bella Coola Eagle Lodge"
+  category: ["Lodging", "Food & Drink"]
+  community: "Bella Coola"
+  lat: 52.3658886
+  lng: -126.6551403
+  website: "https://www.eaglelodgebc.com/"
+  services: ["rooms", "sauna", "hot tub", "dining"]
+  description: "Guest lodge with mountain views, sauna, hot tub and dining room."
+
+- name: "Tallheo Cannery Guest House"
+  category: ["Lodging"]
+  community: "Bella Coola"
+  lat: 52.389587
+  lng: -126.8349153
+  description: "Historic cannery across the inlet, now a unique guest house."
+
+- name: "Bella Coola Mountain Lodge"
+  category: ["Lodging", "Food & Drink"]
+  community: "Bella Coola"
+  lat: 52.3915214
+  lng: -126.5482482
+  services: ["rooms", "dining"]
+  description: "Rustic mountain lodge in the heart of Bella Coola with comfortable rooms and dining."
+
+- name: "Tilted Trees Studio"
+  category: ["Lodging"]
+  community: "Bella Coola"
+  services: ["loft suite"]
+  description: "Eco-friendly loft accommodation in the Bella Coola Valley."
+
+- name: "Foxwood Suite"
+  category: ["Lodging"]
+  community: "Bella Coola"
+  lat: 52.3913486
+  lng: -126.5494143
+  services: ["B&B", "suite"]
+  description: "Private guest suite / bed & breakfast in Bella Coola."
+
+- name: "Bella Coola Grizzly Tours"
+  category: ["Outdoor & Guiding", "Lodging"]
+  community: "Bella Coola"
+  lat: 52.3902981
+  lng: -126.5415043
+  website: "https://www.bcgrizzlytours.com/"
+  services: ["grizzly viewing", "boat tours", "chalet accommodation"]
+  description: "Land- and marine-based grizzly bear viewing tours, hot-spring boat trips and chalet stays."
+
+- name: "Kynoch Adventures"
+  category: ["Outdoor & Guiding"]
+  community: "Bella Coola"
+  lat: 52.3914131
+  lng: -126.5488911
+  website: "https://www.kynochadventuretours.com/"
+  services: ["grizzly viewing", "river rafting", "kayaking"]
+  description: "Guided grizzly bear viewing, river rafting and estuary tours led by long-time local naturalists."
+
+- name: "Great Bear Adventures"
+  category: ["Outdoor & Guiding"]
+  community: "Bella Coola"
+  services: ["wildlife tours", "bear viewing"]
+  description: "Guided wildlife and bear-viewing adventures in the Great Bear Rainforest."
+
+- name: "Nan Adventure Tours"
+  category: ["Outdoor & Guiding"]
+  community: "Bella Coola"
+  lat: 52.3745808
+  lng: -126.7934332
+  services: ["charter tours", "wildlife viewing"]
+  description: "Guided and charter tours of the Bella Coola Valley and Great Bear Rainforest."
+
+- name: "Aegir Adventures"
+  category: ["Outdoor & Guiding"]
+  community: "Bella Coola"
+  lat: 52.374738
+  lng: -126.7951498
+  services: ["kayaking", "fjord tours"]
+  description: "Sea-kayaking tours through the fjords and estuaries of the Bella Coola Valley."
+
+- name: "Inner Coast Inlet Tours"
+  category: ["Outdoor & Guiding"]
+  community: "Bella Coola"
+  lat: 52.3889983
+  lng: -126.8366758
+  services: ["boat tours", "wildlife", "culture"]
+  description: "Scenic boat tours exploring the wildlife, culture and history of the inlet."
+
+- name: "Bella Coola Vehicle Rentals"
+  category: ["Transportation", "Automotive"]
+  community: "Bella Coola"
+  lat: 52.3876953
+  lng: -126.5872208
+  services: ["car rental", "SUV", "truck"]
+  description: "Vehicle rentals with pickup and drop-off available."
+
+- name: "Bella Coola Transit"
+  category: ["Transportation"]
+  community: "Bella Coola"
+  services: ["public transit", "accessible service"]
+  description: "Valley public transit with door-to-door accessible service."
+
+- name: "Pacific Coastal Airlines"
+  category: ["Transportation"]
+  community: "Bella Coola"
+  phone: "1-800-663-2872"
+  website: "https://www.pacificcoastal.com/"
+  services: ["scheduled flights", "air travel"]
+  description: "Scheduled passenger air service to the Bella Coola valley and Anahim Lake."
+
+- name: "Pacific Coastal Airlines"
+  category: ["Transportation"]
+  community: "Anahim Lake"
+  phone: "1-800-663-2872"
+  website: "https://www.pacificcoastal.com/"
+  services: ["scheduled flights", "air travel"]
+  description: "Scheduled passenger air service from Anahim Lake to Vancouver and the Bella Coola valley."
+
+- name: "Pacific Coastal Airlines"
+  category: ["Transportation"]
+  community: "Williams Lake"
+  phone: "1-800-663-2872"
+  website: "https://www.pacificcoastal.com/"
+  services: ["scheduled flights", "air travel"]
+  description: "Scheduled passenger air service from Williams Lake to Vancouver."
+
+- name: "Bella Coola Harbour Authority"
+  category: ["Transportation"]
+  community: "Bella Coola"
+  lat: 52.3747016
+  lng: -126.7951729
+  services: ["wharf", "boat launch", "docking"]
+  description: "Public wharf, boat launch and vessel docking."
+
+- name: "Williams Lake & District Credit Union — Bella Coola"
+  category: ["Professional & Financial Services"]
+  community: "Bella Coola"
+  lat: 52.3717709
+  lng: -126.7559674
+  services: ["banking", "ATM"]
+  description: "Credit union branch and ATM."
+
+- name: "Fawn Gunderson Personal Real Estate"
+  category: ["Professional & Financial Services"]
+  community: "Bella Coola"
+  services: ["residential", "commercial", "land", "rural"]
+  description: "Real estate services for residential, commercial, land and rural properties."
+
+- name: "Bella Coola General Hospital"
+  category: ["Health & Emergency"]
+  community: "Bella Coola"
+  phone: "250-799-5311"
+  address: "1025 Elcho Street, Bella Coola, BC V0T 1C0"
+  lat: 52.3734691
+  lng: -126.7572923
+  services: ["hospital", "emergency", "walk-in clinic", "pharmacy"]
+  description: "15-bed hospital providing acute, emergency and residential care, with a walk-in clinic and pharmacy. In an emergency call 911."
+
+# --------------------------- Region-wide / other ----------------------------
+- name: "Tsilhqot'in National Government"
+  category: ["Government & Community Services"]
+  community: "Williams Lake"
+  lat: 52.1327769
+  lng: -122.1426249
+  website: "https://www.tsilhqotin.ca/"
+  description: "Tsilhqot'in Nation central government."

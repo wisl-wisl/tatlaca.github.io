@@ -1,0 +1,24 @@
+{%- comment -%}
+  Renders one business listing card.
+  Usage: {% include business-card.html business=item %}
+  (Search results and map popups render an equivalent card in JavaScript;
+   keep the markup/classes here in sync with assets/js/search.js.)
+{%- endcomment -%}
+{%- assign b = include.business -%}
+{%- assign cats = b.category -%}
+{%- if cats.first -%}{%- assign cats = cats | join: ", " -%}{%- endif -%}
+<div class="biz-card">
+  <h3 class="biz-card__name">{{ b.name | escape }}</h3>
+  <p class="biz-card__meta">
+    {%- if cats and cats != "" %}<span class="biz-tag">{{ cats | escape }}</span>{% endif -%}
+    {%- if b.community %}<span class="biz-tag biz-tag--community">{{ b.community | escape }}</span>{% endif -%}
+  </p>
+  {%- if b.description %}<p class="biz-card__desc">{{ b.description | escape }}</p>{% endif -%}
+  <ul class="biz-card__details">
+    {%- if b.phone %}<li>📞 <a href="tel:{{ b.phone | replace: ' ', '' | replace: '-', '' }}">{{ b.phone | escape }}</a></li>{% endif -%}
+    {%- if b.email %}<li>✉️ <a href="mailto:{{ b.email }}">{{ b.email | escape }}</a></li>{% endif -%}
+    {%- if b.website and b.website != "" %}<li>🌐 <a href="{{ b.website }}" target="_blank" rel="noopener">{{ b.website | replace: 'https://', '' | replace: 'http://', '' | escape }}</a></li>{% endif -%}
+    {%- if b.address %}<li>📍 <a href="{{ '/map/' | relative_url }}?focus={{ b.name | url_encode }}{% if b.community %}&amp;community={{ b.community | url_encode }}{% endif %}" title="View on map">{{ b.address | escape }}</a></li>{% endif -%}
+    {%- if b.hours %}<li>🕑 {{ b.hours | escape }}</li>{% endif -%}
+  </ul>
+</div>

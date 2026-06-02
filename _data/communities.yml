@@ -1,0 +1,49 @@
+# Ordered list of communities along the Williams Lake -> Bella Coola corridor.
+# `name` must match the values used in _data/businesses.yml `community:` fields.
+# Order is roughly east (Williams Lake) to west (Bella Coola), following Highway 20.
+#
+# `lat`/`lng` are the community CENTRE (geocoded via Google Maps). They are the
+# single source for map placement: the map (assets/js/map.js, via
+# assets/communities.json) drops a listing with no exact coords at its
+# community centre, and the cell-coverage layer (assets/cell-coverage.json) reads
+# them too. Add a new community here — with coordinates — before using it in a
+# listing, or its addressed listings won't appear on the map.
+- name: "Williams Lake"
+  lat: 52.1416736
+  lng: -122.1416885
+- name: "Riske Creek"
+  lat: 51.968415
+  lng: -122.529743
+- name: "Alexis Creek"
+  lat: 52.082986
+  lng: -123.277992
+- name: "Chilanko Forks"
+  lat: 52.112068
+  lng: -124.064853
+- name: "Tatla Lake"
+  lat: 51.9037522
+  lng: -124.605428
+- name: "Kleena Kleene"
+  lat: 51.936494
+  lng: -124.801922
+- name: "Towdystan"
+  lat: 52.2611913
+  lng: -125.0897914
+- name: "Nimpo Lake"
+  lat: 52.333333
+  lng: -125.15
+- name: "Anahim Lake"
+  lat: 52.4665877
+  lng: -125.3079809
+- name: "Stuie"
+  lat: 52.369857
+  lng: -126.065858
+- name: "Firvale"
+  lat: 52.433333
+  lng: -126.283333
+- name: "Hagensborg"
+  lat: 52.3908829
+  lng: -126.5422538
+- name: "Bella Coola"
+  lat: 52.3721277
+  lng: -126.7539346

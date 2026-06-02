@@ -1,0 +1,54 @@
+# =============================================================================
+# Approximate cellular coverage areas — Williams Lake -> Bella Coola corridor
+# =============================================================================
+# Shown as green zones (with a 📶 badge) on the map (/map/) and summarised in the
+# home-page emergency card. Each entry is drawn as an APPROXIMATE circle centred
+# on its community.
+#
+# `name` must match a community in _data/communities.yml — the circle's centre
+# coordinates are taken from there (single source; not duplicated here).
+#
+# SAFETY / ACCURACY NOTE (read before editing):
+#   Coverage here is compiled from public reports (2024-2025) and is mostly
+#   TELUS. It is limited to the immediate area of each community — Highway 20
+#   *between* communities has long stretches with NO signal. Only communities
+#   with a confirmed, operational tower are listed. Towers reported as still
+#   "planned" (e.g. Kleena Kleene, Chilanko Forks/Puntzi Lake) are intentionally
+#   left out until confirmed. Do NOT treat these zones as guaranteed coverage.
+#
+# Fields: name (must match a community), radius_km (approx), carriers, note
+# -----------------------------------------------------------------------------
+- name: "Williams Lake"
+  radius_km: 12
+  carriers: "Bell, Rogers, Telus"
+  note: "Full town coverage."
+
+- name: "Alexis Creek"
+  radius_km: 7
+  carriers: "Telus"
+  note: "Telus towers at Alexis Creek and nearby Redstone (Tsi Del Del)."
+
+- name: "Tatla Lake"
+  radius_km: 6
+  carriers: "Telus"
+  note: "Telus tower by the Tatla Lake school; signal near the community only."
+
+- name: "Nimpo Lake"
+  radius_km: 6
+  carriers: "Telus"
+  note: "Telus tower; signal near the community only."
+
+- name: "Anahim Lake"
+  radius_km: 7
+  carriers: "Telus (Bell/Rogers reported)"
+  note: "Telus tower; signal near the community only."
+
+- name: "Hagensborg"
+  radius_km: 7
+  carriers: "Telus, Bell"
+  note: "Telus tower serving the central Bella Coola valley."
+
+- name: "Bella Coola"
+  radius_km: 6
+  carriers: "Bell, Rogers, Telus"
+  note: "Valley-town coverage; can be spotty."

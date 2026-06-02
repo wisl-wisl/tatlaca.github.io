@@ -1,0 +1,198 @@
+// Custom styles for the directory (loaded automatically by Just the Docs).
+
+// --- Sidebar site title ------------------------------------------------------
+// The site name is long; Just the Docs gives the title a fixed-height header
+// with height:100%, so a multi-line title overflows upward and gets clipped.
+// Let the header grow and wrap the title cleanly instead.
+.site-header {
+  height: auto;
+  min-height: $header-height;
+}
+
+.site-title {
+  height: auto;
+  padding-top: $sp-2;
+  padding-bottom: $sp-2;
+  font-size: 1.05rem !important;
+  line-height: 1.3 !important;
+}
+
+// --- GitHub icon in the auxiliary nav ----------------------------------------
+.aux-nav-github {
+  display: inline-flex;
+  align-items: center;
+}
+
+.aux-nav-github svg {
+  vertical-align: middle;
+}
+
+// --- Embedded submission form ------------------------------------------------
+.form-embed {
+  max-width: 700px;
+  margin: 1rem 0;
+}
+
+.form-embed iframe {
+  width: 100%;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+}
+
+// --- Emergency contacts card -------------------------------------------------
+.emergency-card {
+  border: 1px solid #d23b3b;
+  border-left: 5px solid #d23b3b;
+  background: #fdf1f1;
+  border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.emergency-card__lead {
+  margin: 0 0 0.35rem;
+  font-size: 0.98rem;
+  color: $grey-dk-200;
+}
+
+.emergency-card__911 {
+  display: inline-block;
+  background: #d23b3b;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border-radius: 6px;
+  padding: 0.05rem 0.5rem;
+  margin-right: 0.4rem;
+}
+
+.emergency-card__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.85rem;
+  color: $grey-dk-100;
+}
+
+.emergency-card__list li {
+  margin: 0.12rem 0;
+}
+
+.emergency-card__list a {
+  white-space: nowrap;
+}
+
+.emergency-card__note {
+  margin: 0.4rem 0 0;
+  padding-top: 0.35rem;
+  border-top: 1px solid #f0c9c9;
+  font-size: 0.8rem;
+  color: $grey-dk-100;
+}
+
+// --- Map cell-coverage legend ------------------------------------------------
+.map-legend {
+  font-size: 0.85rem;
+  color: $grey-dk-100;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.map-legend__cell {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  vertical-align: -1px;
+  margin-right: 0.2rem;
+  border-radius: 3px;
+  background: rgba(47, 125, 50, 0.25);
+  border: 1px solid #2f7d32;
+}
+
+// --- Global search box -------------------------------------------------------
+.dir-search {
+  margin: 1.5rem 0 2rem;
+}
+
+.dir-search__input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.75rem 1rem;
+  font-size: 1.1rem;
+  border: 2px solid $grey-dk-000;
+  border-radius: 8px;
+}
+
+.dir-search__input:focus {
+  outline: none;
+  border-color: $link-color;
+}
+
+.dir-search__status {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: $grey-dk-100;
+}
+
+// --- Listing cards -----------------------------------------------------------
+.biz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.biz-card {
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+  background: $body-background-color;
+}
+
+.biz-card__name {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+}
+
+.biz-card__meta {
+  margin: 0 0 0.5rem;
+}
+
+.biz-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  margin: 0 0.3rem 0.3rem 0;
+  border-radius: 999px;
+  background: $grey-lt-200;
+  color: $grey-dk-200;
+}
+
+.biz-tag--community {
+  background: #e3f0e3;
+  color: #25551f;
+}
+
+.biz-card__desc {
+  margin: 0 0 0.6rem;
+  font-size: 0.9rem;
+}
+
+.biz-card__details {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.9rem;
+}
+
+.biz-card__details li {
+  margin: 0.15rem 0;
+}
+
+// --- Map ---------------------------------------------------------------------
+#dir-map {
+  width: 100%;
+  height: 70vh;
+  min-height: 400px;
+  border-radius: 8px;
+  border: 1px solid $border-color;
+}

@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /assets/cell-coverage.json
+---
+{%- comment -%}
+  Approximate cellular coverage zones, generated from _data/cell_coverage.yml.
+  Each zone's centre coordinates come from the matching community in
+  _data/communities.yml (single source). Drawn as circles + a 📶 badge in
+  assets/js/map.js. See cell_coverage.yml for the safety/accuracy caveats.
+{%- endcomment -%}
+{%- assign first = true -%}
+[
+{%- for z in site.data.cell_coverage -%}
+  {%- assign comm = site.data.communities | where: "name", z.name | first -%}
+  {%- if comm.lat and comm.lng -%}
+    {%- unless first -%},{%- endunless -%}{%- assign first = false -%}
+  {
+    "name": {{ z.name | jsonify }},
+    "lat": {{ comm.lat }},
+    "lng": {{ comm.lng }},
+    "radius_km": {{ z.radius_km }},
+    "carriers": {{ z.carriers | jsonify }},
+    "note": {{ z.note | jsonify }}
+  }
+  {%- endif -%}
+{%- endfor -%}
+]

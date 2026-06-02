@@ -1,0 +1,8 @@
+<p class="text-small text-grey-dk-000 mb-0">
+  open source business directory by
+  <a href="https://wisl.earth" target="_blank" rel="noopener">WISL</a>.
+  {% if site.version and site.github_repo %}
+  <span aria-hidden="true">&middot;</span>
+  <a href="{{ site.github_repo }}/releases/tag/v{{ site.version }}" target="_blank" rel="noopener">v{{ site.version }}</a>
+  {% endif %}
+</p>

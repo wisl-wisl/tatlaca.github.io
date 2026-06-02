@@ -1,0 +1,15 @@
+---
+layout: null
+permalink: /assets/communities.json
+---
+{%- comment -%}
+  Community centres, generated from _data/communities.yml. The map
+  (assets/js/map.js) fetches this to place listings that have no exact
+  coordinates at their community centre. Single source — edit communities.yml.
+{%- endcomment -%}
+{%- assign comms = site.data.communities | where_exp: "c", "c.lat" -%}
+[
+{%- for c in comms -%}
+  { "name": {{ c.name | jsonify }}, "lat": {{ c.lat }}, "lng": {{ c.lng }} }{%- unless forloop.last -%},{%- endunless -%}
+{%- endfor -%}
+]

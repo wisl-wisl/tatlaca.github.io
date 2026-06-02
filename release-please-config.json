@@ -18,7 +18,9 @@
   ],
   "packages": {
     ".": {
-      "extra-files": ["_config.yml"]
+      "extra-files": [
+        { "type": "generic", "path": "_config.yml" }
+      ]
     }
   }
 }

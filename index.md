@@ -40,6 +40,8 @@ number, address, community, or service.
   </p>
 </aside>
 
-Browse instead: [by category](/browse/categories/){: .btn .btn-outline } [by community](/browse/communities/){: .btn .btn-outline } [on the map](/map/){: .btn .btn-outline }
+Browse instead:
+
+[by category](/browse/categories/){: .btn .btn-outline } [by community](/browse/communities/){: .btn .btn-outline } [on the map](/map/){: .btn .btn-outline }
 
 <script src="{{ '/assets/js/search.js' | relative_url }}" data-search-url="{{ '/assets/search-data.json' | relative_url }}"></script>

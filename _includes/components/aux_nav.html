@@ -11,6 +11,12 @@
         </a>
       </li>
     {% endfor %}
+    <li class="aux-nav-list-item">
+      <button type="button" class="site-button color-mode-toggle js-color-mode-toggle"
+              aria-label="Toggle dark mode" title="Toggle dark mode" aria-pressed="false">
+        <span class="color-mode-toggle__icon" aria-hidden="true">🌙</span>
+      </button>
+    </li>
     {% if site.github_repo %}
       <li class="aux-nav-list-item">
         <a href="{{ site.github_repo }}" class="site-button aux-nav-github"

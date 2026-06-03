@@ -1,0 +1,20 @@
+// Custom semantic colour variables for the directory.
+//
+// Just the Docs imports this file (custom/setup) BEFORE the colour scheme, so we
+// declare the variables here with light-mode defaults using !default. The active
+// scheme — `tatlaca` (light) or `tatlaca-dark` — can override any of them, and
+// _sass/custom/custom.scss consumes them. Declaring them here means every scheme
+// (including the stock light/dark assets) compiles without "undefined variable".
+
+$muted-text-color: $grey-dk-100 !default;
+
+$emergency-bg: #fdf1f1 !default;
+$emergency-border: #d23b3b !default;
+$emergency-note-border: #f0c9c9 !default;
+
+$tag-bg: $grey-lt-200 !default;
+$tag-text: $grey-dk-200 !default;
+$community-tag-bg: #e3f0e3 !default;
+$community-tag-text: #25551f !default;
+
+$search-input-border: $grey-dk-000 !default;

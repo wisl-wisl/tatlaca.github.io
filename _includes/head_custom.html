@@ -1,0 +1,58 @@
+<script>
+  // Dark mode. The stylesheet <link> above is just-the-docs-default.css (the
+  // light "tatlaca" scheme); just-the-docs-dark.css is "tatlaca-dark". We toggle
+  // by swapping that filename. This runs in <head> so the choice is applied
+  // before first paint (no flash). The toggle button lives in the aux nav.
+  (function () {
+    // Our scheme stylesheet specifically — not the first <link>, since the Google
+    // Maps script injects font stylesheets ahead of ours on the map page.
+    function linkEl() {
+      return document.querySelector('link[rel="stylesheet"][href*="just-the-docs-default"], link[rel="stylesheet"][href*="just-the-docs-dark"]');
+    }
+    function applyDark(dark) {
+      var l = linkEl(); if (!l) return;
+      var h = l.getAttribute('href');
+      l.setAttribute('href', dark
+        ? h.replace('just-the-docs-default.css', 'just-the-docs-dark.css')
+        : h.replace('just-the-docs-dark.css', 'just-the-docs-default.css'));
+    }
+    function isDark() {
+      var l = linkEl();
+      return !!l && l.getAttribute('href').indexOf('just-the-docs-dark') !== -1;
+    }
+    function preferDark() {
+      try {
+        var p = new URLSearchParams(location.search).get('theme'); // ?theme=dark|light
+        if (p) return p === 'dark';
+        var saved = localStorage.getItem('color-mode');
+        if (saved) return saved === 'dark';
+      } catch (e) {}
+      return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    }
+    function syncButton(dark) {
+      var btn = document.querySelector('.js-color-mode-toggle');
+      if (!btn) return;
+      btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+      var icon = btn.querySelector('.color-mode-toggle__icon');
+      if (icon) icon.textContent = dark ? '☀️' : '🌙';
+    }
+    function setMode(dark) {
+      window.__colorModeDark = dark;        // deterministic flag the map reads
+      applyDark(dark);
+      try { localStorage.setItem('color-mode', dark ? 'dark' : 'light'); } catch (e) {}
+      syncButton(dark);
+      document.dispatchEvent(new CustomEvent('colormodechange', { detail: { dark: dark } }));
+    }
+
+    var startDark = preferDark();
+    window.__colorModeDark = startDark;     // set before map.js runs
+    applyDark(startDark);                   // no-flash: apply before paint
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var btn = document.querySelector('.js-color-mode-toggle');
+      if (!btn) return;
+      syncButton(isDark());
+      btn.addEventListener('click', function () { setMode(!isDark()); });
+    });
+  })();
+</script>

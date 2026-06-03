@@ -427,8 +427,8 @@
   category: ["Fuel"]
   community: "Williams Lake"
   address: "Williams Lake City Hall, 450 Mart Street, Williams Lake, BC V2G 1N3"
-  services: ["EV charging", "DC fast charger", "CCS", "CHAdeMO", "Tesla Supercharger"]
-  description: "Public EV charging in Williams Lake — BC Hydro DC fast charger at City Hall, plus fast chargers and Tesla Superchargers at Prosperity Ridge."
+  services: ["EV charging", "DC fast charger", "CCS", "CHAdeMO"]
+  description: "BC Hydro public DC fast charger at Williams Lake City Hall."
 
 - name: "Williams Lake Regional Airport (YWL)"
   category: ["Transportation"]
@@ -439,6 +439,118 @@
   website: "https://www.williamslake.ca/195/Airport"
   services: ["scheduled flights", "general aviation", "charters", "customs (port of entry)"]
   description: "The regional airport (CYWL), ~8 km northeast of town — scheduled service to Vancouver (Pacific Coastal), general aviation and a CBSA port of entry."
+
+- name: "Chilcotin Guns"
+  category: ["Outdoor & Guiding", "Arts & Retail"]
+  community: "Williams Lake"
+  lat: 52.1230585
+  lng: -122.1094927
+  phone: "250-392-6800"
+  address: "1542 Broadway Avenue S, Williams Lake, BC V2G 2X3"
+  website: "https://chilcotinguns.ca/"
+  services: ["firearms", "ammunition", "fishing tackle", "hunting gear", "camping equipment", "clothing"]
+  description: "Sporting-goods and gun store — firearms, fishing tackle, hunting, camping gear and outdoor clothing."
+
+- name: "Coast Fraser Inn"
+  category: ["Lodging"]
+  community: "Williams Lake"
+  lat: 52.135468
+  lng: -122.13488
+  phone: "250-398-7055"
+  address: "285 Donald Road, Williams Lake, BC V2G 4K4"
+  website: "https://www.coasthotels.com/coast-fraser-inn"
+  services: ["hotel", "rooms", "meeting space"]
+  description: "Full-service Coast hotel in Williams Lake."
+
+- name: "Best Western Williams Lake Hotel"
+  category: ["Lodging"]
+  community: "Williams Lake"
+  lat: 52.1230041
+  lng: -122.0921149
+  phone: "778-412-9000"
+  address: "1850 Broadway Avenue S, Williams Lake, BC V2G 5G8"
+  website: "https://www.bestwestern.com/en_US/book/hotels-in-williams-lake/best-western-williams-lake-hotel/propertyCode.62128.html"
+  services: ["hotel", "rooms"]
+  description: "Best Western hotel on the south end of Williams Lake."
+
+- name: "Sandman Hotel & Suites Williams Lake"
+  category: ["Lodging"]
+  community: "Williams Lake"
+  lat: 52.1288091
+  lng: -122.1366718
+  address: "664 Oliver Street, Williams Lake, BC V2G 1M6"
+  website: "https://www.sandmanhotels.com/williams-lake"
+  services: ["hotel", "suites", "rooms"]
+  description: "Sandman hotel and suites in downtown Williams Lake."
+
+- name: "Williams Lake Dog Park (Boitanio Park)"
+  category: ["Pets & Veterinary"]
+  community: "Williams Lake"
+  lat: 52.1322005
+  lng: -122.1356636
+  address: "Boitanio Park, Borland Street, Williams Lake, BC"
+  services: ["off-leash dog park", "fenced", "large dog area", "small dog area"]
+  description: "Fenced off-leash dog park at Boitanio Park behind the community centre, with separate large- and small-dog areas."
+
+- name: "Halls Organics"
+  category: ["Agriculture", "Arts & Retail"]
+  community: "Williams Lake"
+  lat: 52.123173
+  lng: -122.065765
+  phone: "250-398-2899"
+  email: "sales.hallsorganics@shaw.ca"
+  address: "107 Falcon Road, Williams Lake, BC"
+  services: ["organic seeds", "plants", "garden supplies", "organic teas & spices", "natural body care", "water & air treatment"]
+  description: "Organic garden centre and natural-products store — heirloom seeds, plants, organic teas and spices, and natural body-care."
+
+- name: "Williams Lake Rest Area"
+  category: ["Transportation"]
+  community: "Williams Lake"
+  lat: 52.1184523
+  lng: -122.0490906
+  address: "Highway 97, ~10 km south of Williams Lake, BC"
+  services: ["rest area", "washrooms", "wheelchair accessible"]
+  description: "Highway 97 northbound rest area about 10 km south of Williams Lake, with accessible washrooms — the only truck-accessible stop north of Big Bar (near Clinton)."
+
+- name: "Chilcotin Handi Mart"
+  category: ["Groceries & General Store", "Fuel"]
+  community: "Williams Lake"
+  lat: 52.1123812
+  lng: -122.1715406
+  phone: "778-412-9099"
+  address: "702 Hodgson Road, Williams Lake, BC V2G 3R3"
+  services: ["convenience store", "gas", "snacks"]
+  description: "Convenience store and gas stop on Hodgson Road, on the west side of Williams Lake."
+
+- name: "Tesla Supercharger — Williams Lake"
+  category: ["Fuel"]
+  community: "Williams Lake"
+  lat: 52.1129322
+  lng: -122.1250365
+  address: "1185 Prosperity Way, Williams Lake, BC V2G 0A6"
+  services: ["EV charging", "Tesla Supercharger", "250 kW", "24/7"]
+  description: "Eight Tesla V3 Superchargers (up to 250 kW, open 24/7) at Prosperity Ridge Shopping Centre, just off Highway 97."
+
+- name: "FLO EV Charging — Williams Lake"
+  category: ["Fuel"]
+  community: "Williams Lake"
+  lat: 52.1128248
+  lng: -122.1252942
+  address: "1185 Prosperity Way, Williams Lake, BC V2G 0A6"
+  website: "https://www.flo.com/"
+  services: ["EV charging", "FLO network"]
+  description: "FLO-network EV charging at Prosperity Ridge Shopping Centre."
+
+- name: "BC SPCA — Williams Lake & District Branch"
+  category: ["Pets & Veterinary"]
+  community: "Williams Lake"
+  lat: 52.0914676
+  lng: -122.1556645
+  phone: "250-392-2179"
+  address: "709 Bond Lake Road, Williams Lake, BC V2G 4Y3"
+  website: "https://spca.bc.ca/locations/williams-lake/"
+  services: ["animal shelter", "pet adoption", "stray & surrendered animals"]
+  description: "BC SPCA branch — animal shelter and pet adoption serving the Williams Lake area."
 
 # ------------------------------ Riske Creek ---------------------------------
 - name: "Historic Chilcotin Lodge"
@@ -1088,6 +1200,8 @@
 - name: "Pollywog Marsh Rest Area"
   category: ["Transportation", "Fuel"]
   community: "Anahim Lake"
+  lat: 51.9409428
+  lng: -124.460695
   address: "Highway 20 (Pollywog Marsh), west of Anahim Lake, BC"
   services: ["rest area", "picnic tables", "outhouse", "EV charging", "DC fast charger"]
   description: "Highway 20 rest area at Pollywog Marsh (a Ducks Unlimited wetland) west of Anahim Lake — picnic tables, outhouse and a BC Hydro EV fast charger."
@@ -1190,6 +1304,8 @@
 - name: "Bella Coola Airport (QBC)"
   category: ["Transportation"]
   community: "Hagensborg"
+  lat: 52.3877487
+  lng: -126.587326
   address: "Highway 20, Hagensborg, BC"
   services: ["scheduled flights", "general aviation"]
   description: "The Bella Coola valley airport (CYBD / QBC), located in Hagensborg — scheduled Pacific Coastal service to Vancouver and Anahim Lake."

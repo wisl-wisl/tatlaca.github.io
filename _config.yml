@@ -55,6 +55,17 @@ markdown: kramdown
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
+  - jekyll-minifier
+
+# Minify the built HTML, CSS and JS in production builds (JEKYLL_ENV=production).
+# JS minification uses uglifier (UglifyJS), which is ES5-only — keep the site's
+# JavaScript ES5-compatible (var/function, no arrow functions) or the build will
+# fail. A JS runtime is required: CI's ubuntu runner has Node; the local Docker
+# image installs it (see Dockerfile).
+jekyll-minifier:
+  compress_javascript: true
+  compress_css: true
+  remove_comments: true
 
 # Files Jekyll should not copy into the build
 exclude:

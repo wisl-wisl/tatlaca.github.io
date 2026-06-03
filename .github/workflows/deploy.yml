@@ -46,6 +46,18 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      # Validate the built site: internal links, images and scripts. External
+      # business sites are NOT fetched (--disable-external) so flaky third-party
+      # sites can't fail the deploy; HTTPS isn't enforced since some listed sites
+      # are http-only. A broken internal link fails the build (no deploy).
+      - name: Check links (html-proofer)
+        run: |
+          bundle exec htmlproofer ./_site \
+            --disable-external \
+            --ignore-urls "/^(tel|mailto):/" \
+            --allow-hash-href \
+            --no-enforce-https
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
 

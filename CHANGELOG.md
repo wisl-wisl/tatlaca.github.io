@@ -11,6 +11,13 @@ For this directory the version parts mean:
 - **minor** — new capabilities or notable content: a new feature or a batch of new listings.
 - **patch** — small fixes: individual listing corrections, copy or style tweaks.
 
+## [0.1.8](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.7...v0.1.8) (2026-06-03)
+
+
+### Added
+
+* dark mode (toggle + OS default, dark map) ([#15](https://github.com/wisl-wisl/tatlaca.github.io/issues/15)) ([42e6834](https://github.com/wisl-wisl/tatlaca.github.io/commit/42e68347b6d050127c79b012b7069612dfa3a7d7))
+
 ## [0.1.7](https://github.com/wisl-wisl/tatlaca.github.io/compare/v0.1.6...v0.1.7) (2026-06-02)
 
 

@@ -1,0 +1,33 @@
+// "tatlaca-dark" colour scheme — slate accent on a dark background.
+//
+// Mirrors Just the Docs' stock `dark` scheme mappings, but keeps the tatlaca
+// slate accent (lightened for contrast) and sets dark values for the directory's
+// custom variables (see _sass/custom/setup.scss). Compiled into
+// assets/css/just-the-docs-dark.css by the repo's assets/css/just-the-docs-dark.scss.
+
+$color-scheme: dark;
+$body-background-color: $grey-dk-300;
+$body-heading-color: $grey-lt-000;
+$body-text-color: $grey-lt-300;
+$link-color: #7fb0e0; // slate, lightened for a dark background
+$nav-child-link-color: $grey-dk-000;
+$sidebar-color: $grey-dk-300;
+$base-button-color: $grey-dk-250;
+$btn-primary-color: #3f6f9f; // slate, sized for a dark button
+$code-background-color: #0d1117;
+$feedback-color: darken($sidebar-color, 3%);
+$table-background-color: $grey-dk-250;
+$search-background-color: $grey-dk-250;
+$search-result-preview-color: $grey-lt-300;
+$border-color: $grey-dk-200;
+
+// Directory custom variables (dark)
+$muted-text-color: #9aa1a9;
+$emergency-bg: #2e1d1f;
+$emergency-border: #d23b3b;
+$emergency-note-border: #5a2e31;
+$tag-bg: $grey-dk-100;
+$tag-text: $grey-lt-100;
+$community-tag-bg: #1f3a28;
+$community-tag-text: #a9d9b4;
+$search-input-border: $grey-dk-100;

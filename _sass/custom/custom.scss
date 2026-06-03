@@ -1,4 +1,7 @@
 // Custom styles for the directory (loaded automatically by Just the Docs).
+// Colours come from the semantic variables in _sass/custom/setup.scss, which the
+// active colour scheme (tatlaca / tatlaca-dark) overrides — so everything below
+// adapts to light and dark mode.
 
 // --- Sidebar site title ------------------------------------------------------
 // The site name is long; Just the Docs gives the title a fixed-height header
@@ -17,7 +20,7 @@
   line-height: 1.3 !important;
 }
 
-// --- GitHub icon in the auxiliary nav ----------------------------------------
+// --- Auxiliary nav: GitHub icon + dark-mode toggle ---------------------------
 .aux-nav-github {
   display: inline-flex;
   align-items: center;
@@ -25,6 +28,15 @@
 
 .aux-nav-github svg {
   vertical-align: middle;
+}
+
+.color-mode-toggle {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 1.05rem;
+  line-height: 1;
+  color: inherit;
 }
 
 // --- Embedded submission form ------------------------------------------------
@@ -41,9 +53,9 @@
 
 // --- Emergency contacts card -------------------------------------------------
 .emergency-card {
-  border: 1px solid #d23b3b;
-  border-left: 5px solid #d23b3b;
-  background: #fdf1f1;
+  border: 1px solid $emergency-border;
+  border-left: 5px solid $emergency-border;
+  background: $emergency-bg;
   border-radius: 8px;
   padding: 0.6rem 0.85rem;
   margin: 1rem 0 1.25rem;
@@ -52,7 +64,7 @@
 .emergency-card__lead {
   margin: 0 0 0.35rem;
   font-size: 0.98rem;
-  color: $grey-dk-200;
+  color: $body-text-color;
 }
 
 .emergency-card__911 {
@@ -71,7 +83,7 @@
   margin: 0;
   padding: 0;
   font-size: 0.85rem;
-  color: $grey-dk-100;
+  color: $body-text-color;
 }
 
 .emergency-card__list li {
@@ -85,15 +97,15 @@
 .emergency-card__note {
   margin: 0.4rem 0 0;
   padding-top: 0.35rem;
-  border-top: 1px solid #f0c9c9;
+  border-top: 1px solid $emergency-note-border;
   font-size: 0.8rem;
-  color: $grey-dk-100;
+  color: $muted-text-color;
 }
 
 // --- Map cell-coverage legend ------------------------------------------------
 .map-legend {
   font-size: 0.85rem;
-  color: $grey-dk-100;
+  color: $muted-text-color;
   margin: 0.5rem 0 0.75rem;
 }
 
@@ -118,8 +130,10 @@
   box-sizing: border-box;
   padding: 0.75rem 1rem;
   font-size: 1.1rem;
-  border: 2px solid $grey-dk-000;
+  border: 2px solid $search-input-border;
   border-radius: 8px;
+  background: $body-background-color;
+  color: $body-text-color;
 }
 
 .dir-search__input:focus {
@@ -130,7 +144,7 @@
 .dir-search__status {
   margin: 0.5rem 0 0;
   font-size: 0.85rem;
-  color: $grey-dk-100;
+  color: $muted-text-color;
 }
 
 // --- Listing cards -----------------------------------------------------------
@@ -163,13 +177,13 @@
   padding: 0.1rem 0.5rem;
   margin: 0 0.3rem 0.3rem 0;
   border-radius: 999px;
-  background: $grey-lt-200;
-  color: $grey-dk-200;
+  background: $tag-bg;
+  color: $tag-text;
 }
 
 .biz-tag--community {
-  background: #e3f0e3;
-  color: #25551f;
+  background: $community-tag-bg;
+  color: $community-tag-text;
 }
 
 .biz-card__desc {

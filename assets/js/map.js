@@ -22,6 +22,33 @@
   // Roughly centres the Williams Lake -> Bella Coola corridor.
   var CORRIDOR_CENTER = { lat: 52.1, lng: -125.2 };
 
+  // Dark Google Maps style (legacy JSON styling; applies because the map uses no
+  // mapId). Used when the site is in dark mode so the map doesn't glow.
+  var DARK_MAP_STYLE = [
+    { elementType: "geometry", stylers: [{ color: "#242f3e" }] },
+    { elementType: "labels.text.stroke", stylers: [{ color: "#242f3e" }] },
+    { elementType: "labels.text.fill", stylers: [{ color: "#9aa1a9" }] },
+    { featureType: "administrative.locality", elementType: "labels.text.fill", stylers: [{ color: "#d3d8de" }] },
+    { featureType: "poi", elementType: "labels.text.fill", stylers: [{ color: "#9aa1a9" }] },
+    { featureType: "poi.park", elementType: "geometry", stylers: [{ color: "#263c2a" }] },
+    { featureType: "poi.park", elementType: "labels.text.fill", stylers: [{ color: "#6b9a76" }] },
+    { featureType: "road", elementType: "geometry", stylers: [{ color: "#38414e" }] },
+    { featureType: "road", elementType: "geometry.stroke", stylers: [{ color: "#212a37" }] },
+    { featureType: "road", elementType: "labels.text.fill", stylers: [{ color: "#9ca5b3" }] },
+    { featureType: "road.highway", elementType: "geometry", stylers: [{ color: "#746855" }] },
+    { featureType: "road.highway", elementType: "geometry.stroke", stylers: [{ color: "#1f2835" }] },
+    { featureType: "road.highway", elementType: "labels.text.fill", stylers: [{ color: "#f3d19c" }] },
+    { featureType: "transit", elementType: "geometry", stylers: [{ color: "#2f3948" }] },
+    { featureType: "water", elementType: "geometry", stylers: [{ color: "#17263c" }] },
+    { featureType: "water", elementType: "labels.text.fill", stylers: [{ color: "#515c6d" }] }
+  ];
+
+  // True when the active stylesheet is the dark scheme (see _includes/head_custom.html).
+  function isDark() {
+    var l = document.querySelector('link[rel="stylesheet"]');
+    return !!l && l.getAttribute("href").indexOf("just-the-docs-dark") !== -1;
+  }
+
   // Deterministic small offset (golden-angle spiral) so same-community markers
   // don't stack. `n` is the listing's index within its community.
   function spread(center, n) {
@@ -116,8 +143,14 @@
       center: CORRIDOR_CENTER,
       zoom: 7,
       mapTypeControl: true,
+      styles: isDark() ? DARK_MAP_STYLE : [],
     });
     var info = new google.maps.InfoWindow();
+
+    // Re-style the map when the dark-mode toggle fires.
+    document.addEventListener("colormodechange", function (e) {
+      map.setOptions({ styles: e.detail && e.detail.dark ? DARK_MAP_STYLE : [] });
+    });
 
     drawCoverage(map, info);
 

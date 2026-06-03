@@ -51,6 +51,24 @@
   border-radius: 8px;
 }
 
+// The Google Form is a cross-origin iframe we can't restyle, and it stays light.
+// In dark mode, frame it as a clean white card on the dark page so it reads as an
+// intentional sheet rather than a bare white block. ($color-scheme is set per
+// compiled scheme — "dark" only in tatlaca-dark.)
+@if $color-scheme == "dark" {
+  .form-embed {
+    background: #fff;
+    padding: 8px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+  }
+
+  .form-embed iframe {
+    border: 0;
+    border-radius: 6px;
+  }
+}
+
 // --- Emergency contacts card -------------------------------------------------
 .emergency-card {
   border: 1px solid $emergency-border;

@@ -43,10 +43,11 @@
     { featureType: "water", elementType: "labels.text.fill", stylers: [{ color: "#515c6d" }] }
   ];
 
-  // True when the active stylesheet is the dark scheme (see _includes/head_custom.html).
+  // Dark mode flag, published by _includes/head_custom.html (set before this runs
+  // and updated on toggle). A global is reliable; re-querying the DOM at init is
+  // racy because the Maps script injects its own stylesheets.
   function isDark() {
-    var l = document.querySelector('link[rel="stylesheet"]');
-    return !!l && l.getAttribute("href").indexOf("just-the-docs-dark") !== -1;
+    return !!window.__colorModeDark;
   }
 
   // Deterministic small offset (golden-angle spiral) so same-community markers

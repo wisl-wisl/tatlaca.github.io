@@ -4,7 +4,11 @@
   // by swapping that filename. This runs in <head> so the choice is applied
   // before first paint (no flash). The toggle button lives in the aux nav.
   (function () {
-    function linkEl() { return document.querySelector('link[rel="stylesheet"]'); }
+    // Our scheme stylesheet specifically — not the first <link>, since the Google
+    // Maps script injects font stylesheets ahead of ours on the map page.
+    function linkEl() {
+      return document.querySelector('link[rel="stylesheet"][href*="just-the-docs-default"], link[rel="stylesheet"][href*="just-the-docs-dark"]');
+    }
     function applyDark(dark) {
       var l = linkEl(); if (!l) return;
       var h = l.getAttribute('href');
@@ -33,13 +37,16 @@
       if (icon) icon.textContent = dark ? '☀️' : '🌙';
     }
     function setMode(dark) {
+      window.__colorModeDark = dark;        // deterministic flag the map reads
       applyDark(dark);
       try { localStorage.setItem('color-mode', dark ? 'dark' : 'light'); } catch (e) {}
       syncButton(dark);
       document.dispatchEvent(new CustomEvent('colormodechange', { detail: { dark: dark } }));
     }
 
-    applyDark(preferDark()); // no-flash: apply before paint
+    var startDark = preferDark();
+    window.__colorModeDark = startDark;     // set before map.js runs
+    applyDark(startDark);                   // no-flash: apply before paint
 
     document.addEventListener('DOMContentLoaded', function () {
       var btn = document.querySelector('.js-color-mode-toggle');

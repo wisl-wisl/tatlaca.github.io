@@ -4,9 +4,11 @@
 # so mounting the source over /srv/jekyll at runtime does not clobber them.
 FROM ruby:3.3-slim
 
-# build-essential + git are needed to compile the theme's native gems.
+# build-essential + git compile the theme's native gems; libcurl4 is needed by
+# html-proofer's HTTP library (ethon/typhoeus); nodejs is the JS runtime that
+# jekyll-minifier (uglifier) uses to minify JS. (CI's ubuntu runner has these.)
 RUN apt-get update -qq \
-    && apt-get install -y -qq --no-install-recommends build-essential git \
+    && apt-get install -y -qq --no-install-recommends build-essential git libcurl4 nodejs \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /srv/jekyll
